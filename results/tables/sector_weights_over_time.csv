@@ -1,0 +1,1801 @@
+rebalance_date,fund,sector,weight
+2021-01-04,Combined Equal Weight,Comm,0.08333333333333333
+2021-01-04,Combined Equal Weight,Consumer,0.08333333333333333
+2021-01-04,Combined Equal Weight,Energy,0.08333333333333333
+2021-01-04,Combined Equal Weight,Financials,0.08333333333333333
+2021-01-04,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-01-04,Combined Equal Weight,Industrials,0.08333333333333333
+2021-01-04,Combined Equal Weight,Materials,0.08333333333333333
+2021-01-04,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-01-04,Combined Equal Weight,Tech,0.08333333333333333
+2021-01-04,Combined Equal Weight,Utilities,0.08333333333333333
+2021-01-04,Combined Maximum Sharpe,Comm,0.23736876290525416
+2021-01-04,Combined Maximum Sharpe,Consumer,3.679666568147499e-17
+2021-01-04,Combined Maximum Sharpe,Energy,7.819509653670312e-17
+2021-01-04,Combined Maximum Sharpe,Financials,1.0798689910811451e-16
+2021-01-04,Combined Maximum Sharpe,Healthcare,0.016443251805977947
+2021-01-04,Combined Maximum Sharpe,Industrials,0.11999999999999998
+2021-01-04,Combined Maximum Sharpe,Materials,0.12000000000000001
+2021-01-04,Combined Maximum Sharpe,RealEstate,1.0015710350386407e-16
+2021-01-04,Combined Maximum Sharpe,Tech,0.1199999999999998
+2021-01-04,Combined Maximum Sharpe,Utilities,3.1493943174354084e-17
+2021-01-04,Combined Minimum Variance,Comm,0.2292895277705535
+2021-01-04,Combined Minimum Variance,Consumer,0.15379019492855134
+2021-01-04,Combined Minimum Variance,Energy,1.5934472851274925e-18
+2021-01-04,Combined Minimum Variance,Financials,1.840702766489908e-18
+2021-01-04,Combined Minimum Variance,Healthcare,0.28071162135113376
+2021-01-04,Combined Minimum Variance,Industrials,0.09162812932948289
+2021-01-04,Combined Minimum Variance,Materials,0.10834063364398461
+2021-01-04,Combined Minimum Variance,RealEstate,0.06256558854891953
+2021-01-04,Combined Minimum Variance,Tech,5.579194687991318e-19
+2021-01-04,Combined Minimum Variance,Utilities,0.06183721151012147
+2021-01-04,Combined NewsLens Breadth-Sentiment,Comm,0.11254494604520511
+2021-01-04,Combined NewsLens Breadth-Sentiment,Consumer,0.13035091909474988
+2021-01-04,Combined NewsLens Breadth-Sentiment,Energy,0.06770516784611533
+2021-01-04,Combined NewsLens Breadth-Sentiment,Financials,0.08249563761955969
+2021-01-04,Combined NewsLens Breadth-Sentiment,Healthcare,0.1132351678558281
+2021-01-04,Combined NewsLens Breadth-Sentiment,Industrials,0.07387347174238737
+2021-01-04,Combined NewsLens Breadth-Sentiment,Materials,0.08706196189286233
+2021-01-04,Combined NewsLens Breadth-Sentiment,RealEstate,0.08549225707605908
+2021-01-04,Combined NewsLens Breadth-Sentiment,Tech,0.06236257497497004
+2021-01-04,Combined NewsLens Breadth-Sentiment,Utilities,0.09082358994816399
+2021-01-04,Combined NewsLens Risk Parity,Comm,0.1084895710229487
+2021-01-04,Combined NewsLens Risk Parity,Consumer,0.10596389840951888
+2021-01-04,Combined NewsLens Risk Parity,Energy,0.059309373758536336
+2021-01-04,Combined NewsLens Risk Parity,Financials,0.0778859093383044
+2021-01-04,Combined NewsLens Risk Parity,Healthcare,0.11531528234317831
+2021-01-04,Combined NewsLens Risk Parity,Industrials,0.0839387642896359
+2021-01-04,Combined NewsLens Risk Parity,Materials,0.08417433608107029
+2021-01-04,Combined NewsLens Risk Parity,RealEstate,0.09380403875635276
+2021-01-04,Combined NewsLens Risk Parity,Tech,0.07696256411432438
+2021-01-04,Combined NewsLens Risk Parity,Utilities,0.09858385448565585
+2021-02-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-02-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-02-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-02-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-02-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-02-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-02-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-02-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-02-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-02-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-02-01,Combined Maximum Sharpe,Comm,0.12932867866908546
+2021-02-01,Combined Maximum Sharpe,Consumer,1.0408827806706475e-17
+2021-02-01,Combined Maximum Sharpe,Energy,1.6274381786183813e-16
+2021-02-01,Combined Maximum Sharpe,Financials,1.7682107283409695e-17
+2021-02-01,Combined Maximum Sharpe,Healthcare,0.12000000000000005
+2021-02-01,Combined Maximum Sharpe,Industrials,0.07607563069406897
+2021-02-01,Combined Maximum Sharpe,Materials,0.11999999999999965
+2021-02-01,Combined Maximum Sharpe,RealEstate,3.769625069877595e-16
+2021-02-01,Combined Maximum Sharpe,Tech,0.14892334574556076
+2021-02-01,Combined Maximum Sharpe,Utilities,2.1338292928958248e-16
+2021-02-01,Combined Minimum Variance,Comm,0.23206029238580816
+2021-02-01,Combined Minimum Variance,Consumer,0.15830718045454073
+2021-02-01,Combined Minimum Variance,Energy,6.238802624981487e-19
+2021-02-01,Combined Minimum Variance,Financials,2.4371187372635872e-19
+2021-02-01,Combined Minimum Variance,Healthcare,0.289009688571097
+2021-02-01,Combined Minimum Variance,Industrials,0.09636537114556842
+2021-02-01,Combined Minimum Variance,Materials,0.11316404676516065
+2021-02-01,Combined Minimum Variance,RealEstate,0.06163466573091013
+2021-02-01,Combined Minimum Variance,Tech,1.1510913912392151e-17
+2021-02-01,Combined Minimum Variance,Utilities,0.0459092420566051
+2021-02-01,Combined NewsLens Breadth-Sentiment,Comm,0.12264237071772953
+2021-02-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11186355142898881
+2021-02-01,Combined NewsLens Breadth-Sentiment,Energy,0.05438408073579873
+2021-02-01,Combined NewsLens Breadth-Sentiment,Financials,0.0765206979153378
+2021-02-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.12262855935542925
+2021-02-01,Combined NewsLens Breadth-Sentiment,Industrials,0.06588759717755832
+2021-02-01,Combined NewsLens Breadth-Sentiment,Materials,0.09368111522075503
+2021-02-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08538026942878497
+2021-02-01,Combined NewsLens Breadth-Sentiment,Tech,0.06861569214550882
+2021-02-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1076370135131698
+2021-02-01,Combined NewsLens Risk Parity,Comm,0.10852351172590613
+2021-02-01,Combined NewsLens Risk Parity,Consumer,0.10681589776826197
+2021-02-01,Combined NewsLens Risk Parity,Energy,0.059728359245319086
+2021-02-01,Combined NewsLens Risk Parity,Financials,0.07851430413677354
+2021-02-01,Combined NewsLens Risk Parity,Healthcare,0.11565772640287914
+2021-02-01,Combined NewsLens Risk Parity,Industrials,0.08444424145144065
+2021-02-01,Combined NewsLens Risk Parity,Materials,0.08466938604664252
+2021-02-01,Combined NewsLens Risk Parity,RealEstate,0.0948244778109471
+2021-02-01,Combined NewsLens Risk Parity,Tech,0.07706446171470935
+2021-02-01,Combined NewsLens Risk Parity,Utilities,0.09949350219395031
+2021-03-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-03-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-03-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-03-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-03-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-03-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-03-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-03-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-03-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-03-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-03-01,Combined Maximum Sharpe,Comm,0.04862808906809326
+2021-03-01,Combined Maximum Sharpe,Consumer,3.983984080738077e-16
+2021-03-01,Combined Maximum Sharpe,Energy,0.0
+2021-03-01,Combined Maximum Sharpe,Financials,7.547944050738407e-18
+2021-03-01,Combined Maximum Sharpe,Healthcare,0.11624395296672572
+2021-03-01,Combined Maximum Sharpe,Industrials,0.13266212128785798
+2021-03-01,Combined Maximum Sharpe,Materials,0.0917176300719319
+2021-03-01,Combined Maximum Sharpe,RealEstate,4.150598530276175e-16
+2021-03-01,Combined Maximum Sharpe,Tech,0.11999999999999952
+2021-03-01,Combined Maximum Sharpe,Utilities,8.654664128006215e-17
+2021-03-01,Combined Minimum Variance,Comm,0.2268052531544043
+2021-03-01,Combined Minimum Variance,Consumer,0.15425253507528508
+2021-03-01,Combined Minimum Variance,Energy,0.0007471853197909932
+2021-03-01,Combined Minimum Variance,Financials,6.644664526113776e-18
+2021-03-01,Combined Minimum Variance,Healthcare,0.27777353404262517
+2021-03-01,Combined Minimum Variance,Industrials,0.0977696842773417
+2021-03-01,Combined Minimum Variance,Materials,0.10773278577492458
+2021-03-01,Combined Minimum Variance,RealEstate,0.06635429011886668
+2021-03-01,Combined Minimum Variance,Tech,0.0
+2021-03-01,Combined Minimum Variance,Utilities,0.06509913687631552
+2021-03-01,Combined NewsLens Breadth-Sentiment,Comm,0.09759042209402505
+2021-03-01,Combined NewsLens Breadth-Sentiment,Consumer,0.1327579909463128
+2021-03-01,Combined NewsLens Breadth-Sentiment,Energy,0.06555187609500215
+2021-03-01,Combined NewsLens Breadth-Sentiment,Financials,0.06927923296088638
+2021-03-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.132627620536929
+2021-03-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08660364483271739
+2021-03-01,Combined NewsLens Breadth-Sentiment,Materials,0.07468550327850279
+2021-03-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08513068163078509
+2021-03-01,Combined NewsLens Breadth-Sentiment,Tech,0.07345609433150249
+2021-03-01,Combined NewsLens Breadth-Sentiment,Utilities,0.09647963757219252
+2021-03-01,Combined NewsLens Risk Parity,Comm,0.10856332351884547
+2021-03-01,Combined NewsLens Risk Parity,Consumer,0.10686822585081034
+2021-03-01,Combined NewsLens Risk Parity,Energy,0.05989034553879764
+2021-03-01,Combined NewsLens Risk Parity,Financials,0.07890649801393568
+2021-03-01,Combined NewsLens Risk Parity,Healthcare,0.11643754457145866
+2021-03-01,Combined NewsLens Risk Parity,Industrials,0.08501833018531262
+2021-03-01,Combined NewsLens Risk Parity,Materials,0.08486559981291758
+2021-03-01,Combined NewsLens Risk Parity,RealEstate,0.09565809669258002
+2021-03-01,Combined NewsLens Risk Parity,Tech,0.07701022466671933
+2021-03-01,Combined NewsLens Risk Parity,Utilities,0.10040961388801015
+2021-04-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-04-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-04-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-04-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-04-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-04-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-04-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-04-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-04-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-04-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-04-01,Combined Maximum Sharpe,Comm,6.931202473495868e-16
+2021-04-01,Combined Maximum Sharpe,Consumer,5.4764204680232486e-17
+2021-04-01,Combined Maximum Sharpe,Energy,9.390944944731153e-18
+2021-04-01,Combined Maximum Sharpe,Financials,3.71751310551785e-17
+2021-04-01,Combined Maximum Sharpe,Healthcare,0.054928818616447925
+2021-04-01,Combined Maximum Sharpe,Industrials,0.185988511437857
+2021-04-01,Combined Maximum Sharpe,Materials,0.11999999999999987
+2021-04-01,Combined Maximum Sharpe,RealEstate,2.5636439664556714e-16
+2021-04-01,Combined Maximum Sharpe,Tech,0.11999999999999993
+2021-04-01,Combined Maximum Sharpe,Utilities,1.0638809156974341e-16
+2021-04-01,Combined Minimum Variance,Comm,0.22128851486178047
+2021-04-01,Combined Minimum Variance,Consumer,0.14947245816751698
+2021-04-01,Combined Minimum Variance,Energy,4.758147225289332e-19
+2021-04-01,Combined Minimum Variance,Financials,3.3857825231026303e-18
+2021-04-01,Combined Minimum Variance,Healthcare,0.2655931471416939
+2021-04-01,Combined Minimum Variance,Industrials,0.09858365614133624
+2021-04-01,Combined Minimum Variance,Materials,0.10203540857259484
+2021-04-01,Combined Minimum Variance,RealEstate,0.07479841713524396
+2021-04-01,Combined Minimum Variance,Tech,0.004302501978878363
+2021-04-01,Combined Minimum Variance,Utilities,0.0810297545595498
+2021-04-01,Combined NewsLens Breadth-Sentiment,Comm,0.13967327763476695
+2021-04-01,Combined NewsLens Breadth-Sentiment,Consumer,0.13541342037198906
+2021-04-01,Combined NewsLens Breadth-Sentiment,Energy,0.05376624300828755
+2021-04-01,Combined NewsLens Breadth-Sentiment,Financials,0.06614049713045646
+2021-04-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.09152452835948013
+2021-04-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08428656474074832
+2021-04-01,Combined NewsLens Breadth-Sentiment,Materials,0.08029806796793412
+2021-04-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10197191389077247
+2021-04-01,Combined NewsLens Breadth-Sentiment,Tech,0.06183801226335248
+2021-04-01,Combined NewsLens Breadth-Sentiment,Utilities,0.09599911780002915
+2021-04-01,Combined NewsLens Risk Parity,Comm,0.10831970085560168
+2021-04-01,Combined NewsLens Risk Parity,Consumer,0.10718383056952341
+2021-04-01,Combined NewsLens Risk Parity,Energy,0.06020222662135985
+2021-04-01,Combined NewsLens Risk Parity,Financials,0.07928555408032197
+2021-04-01,Combined NewsLens Risk Parity,Healthcare,0.11675115402903008
+2021-04-01,Combined NewsLens Risk Parity,Industrials,0.08507491819206957
+2021-04-01,Combined NewsLens Risk Parity,Materials,0.08474336942675721
+2021-04-01,Combined NewsLens Risk Parity,RealEstate,0.09589318055805929
+2021-04-01,Combined NewsLens Risk Parity,Tech,0.07635305682975779
+2021-04-01,Combined NewsLens Risk Parity,Utilities,0.10096037783841523
+2021-05-03,Combined Equal Weight,Comm,0.08333333333333333
+2021-05-03,Combined Equal Weight,Consumer,0.08333333333333333
+2021-05-03,Combined Equal Weight,Energy,0.08333333333333333
+2021-05-03,Combined Equal Weight,Financials,0.08333333333333333
+2021-05-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-05-03,Combined Equal Weight,Industrials,0.08333333333333333
+2021-05-03,Combined Equal Weight,Materials,0.08333333333333333
+2021-05-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-05-03,Combined Equal Weight,Tech,0.08333333333333333
+2021-05-03,Combined Equal Weight,Utilities,0.08333333333333333
+2021-05-03,Combined Maximum Sharpe,Comm,2.0830105228379799e-16
+2021-05-03,Combined Maximum Sharpe,Consumer,5.822842336750886e-18
+2021-05-03,Combined Maximum Sharpe,Energy,4.337499537017843e-17
+2021-05-03,Combined Maximum Sharpe,Financials,3.491001984905367e-17
+2021-05-03,Combined Maximum Sharpe,Healthcare,0.03063102977636538
+2021-05-03,Combined Maximum Sharpe,Industrials,0.13317306011019028
+2021-05-03,Combined Maximum Sharpe,Materials,0.12
+2021-05-03,Combined Maximum Sharpe,RealEstate,0.09886140524516429
+2021-05-03,Combined Maximum Sharpe,Tech,0.1199999999999999
+2021-05-03,Combined Maximum Sharpe,Utilities,8.892810547590236e-17
+2021-05-03,Combined Minimum Variance,Comm,0.22076277287381696
+2021-05-03,Combined Minimum Variance,Consumer,0.14967305313669382
+2021-05-03,Combined Minimum Variance,Energy,4.372356962169533e-18
+2021-05-03,Combined Minimum Variance,Financials,4.957586720388951e-18
+2021-05-03,Combined Minimum Variance,Healthcare,0.2646678066664617
+2021-05-03,Combined Minimum Variance,Industrials,0.09891945679524602
+2021-05-03,Combined Minimum Variance,Materials,0.0995975596770508
+2021-05-03,Combined Minimum Variance,RealEstate,0.07482735514492132
+2021-05-03,Combined Minimum Variance,Tech,0.00427483182715984
+2021-05-03,Combined Minimum Variance,Utilities,0.08221968236373023
+2021-05-03,Combined NewsLens Breadth-Sentiment,Comm,0.10675134439802089
+2021-05-03,Combined NewsLens Breadth-Sentiment,Consumer,0.08542279027228783
+2021-05-03,Combined NewsLens Breadth-Sentiment,Energy,0.044489086140627195
+2021-05-03,Combined NewsLens Breadth-Sentiment,Financials,0.09769778681404188
+2021-05-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.1432157332202224
+2021-05-03,Combined NewsLens Breadth-Sentiment,Industrials,0.08470830547336647
+2021-05-03,Combined NewsLens Breadth-Sentiment,Materials,0.07778416096689794
+2021-05-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.09077837784149823
+2021-05-03,Combined NewsLens Breadth-Sentiment,Tech,0.0826316647718229
+2021-05-03,Combined NewsLens Breadth-Sentiment,Utilities,0.10666368757569053
+2021-05-03,Combined NewsLens Risk Parity,Comm,0.10878069298361132
+2021-05-03,Combined NewsLens Risk Parity,Consumer,0.10784074757328295
+2021-05-03,Combined NewsLens Risk Parity,Energy,0.060501823522774396
+2021-05-03,Combined NewsLens Risk Parity,Financials,0.07971700166245044
+2021-05-03,Combined NewsLens Risk Parity,Healthcare,0.11685759949645683
+2021-05-03,Combined NewsLens Risk Parity,Industrials,0.08511663060140012
+2021-05-03,Combined NewsLens Risk Parity,Materials,0.08494981658942
+2021-05-03,Combined NewsLens Risk Parity,RealEstate,0.09659737797250695
+2021-05-03,Combined NewsLens Risk Parity,Tech,0.07633565745598202
+2021-05-03,Combined NewsLens Risk Parity,Utilities,0.1018529362158144
+2021-06-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-06-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-06-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-06-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-06-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-06-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-06-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-06-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-06-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-06-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-06-01,Combined Maximum Sharpe,Comm,0.016227355449894672
+2021-06-01,Combined Maximum Sharpe,Consumer,7.728880263592236e-17
+2021-06-01,Combined Maximum Sharpe,Energy,3.4421752289582942e-18
+2021-06-01,Combined Maximum Sharpe,Financials,1.2595025389533185e-16
+2021-06-01,Combined Maximum Sharpe,Healthcare,2.8176069262818466e-16
+2021-06-01,Combined Maximum Sharpe,Industrials,0.2164730081115046
+2021-06-01,Combined Maximum Sharpe,Materials,0.12846133633759838
+2021-06-01,Combined Maximum Sharpe,RealEstate,0.08817004201222091
+2021-06-01,Combined Maximum Sharpe,Tech,0.12000000000000009
+2021-06-01,Combined Maximum Sharpe,Utilities,8.948104838439492e-17
+2021-06-01,Combined Minimum Variance,Comm,0.2213824667330469
+2021-06-01,Combined Minimum Variance,Consumer,0.1510984534720542
+2021-06-01,Combined Minimum Variance,Energy,3.632019534513453e-18
+2021-06-01,Combined Minimum Variance,Financials,1.6349381862869209e-18
+2021-06-01,Combined Minimum Variance,Healthcare,0.26567834947045454
+2021-06-01,Combined Minimum Variance,Industrials,0.098655005650612
+2021-06-01,Combined Minimum Variance,Materials,0.09954439938576104
+2021-06-01,Combined Minimum Variance,RealEstate,0.0748044557009033
+2021-06-01,Combined Minimum Variance,Tech,0.00430614216267453
+2021-06-01,Combined Minimum Variance,Utilities,0.08256269109749426
+2021-06-01,Combined NewsLens Breadth-Sentiment,Comm,0.12967215268217186
+2021-06-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11852406343635753
+2021-06-01,Combined NewsLens Breadth-Sentiment,Energy,0.048923567935758056
+2021-06-01,Combined NewsLens Breadth-Sentiment,Financials,0.06762129365778816
+2021-06-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.12189510545103696
+2021-06-01,Combined NewsLens Breadth-Sentiment,Industrials,0.09247293235544354
+2021-06-01,Combined NewsLens Breadth-Sentiment,Materials,0.08961951246294844
+2021-06-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.0835427375349855
+2021-06-01,Combined NewsLens Breadth-Sentiment,Tech,0.0773285624482905
+2021-06-01,Combined NewsLens Breadth-Sentiment,Utilities,0.10217001332078288
+2021-06-01,Combined NewsLens Risk Parity,Comm,0.10896279231353562
+2021-06-01,Combined NewsLens Risk Parity,Consumer,0.10925190047151795
+2021-06-01,Combined NewsLens Risk Parity,Energy,0.06112885557920006
+2021-06-01,Combined NewsLens Risk Parity,Financials,0.08085233837746969
+2021-06-01,Combined NewsLens Risk Parity,Healthcare,0.11811911226233641
+2021-06-01,Combined NewsLens Risk Parity,Industrials,0.08614410283896763
+2021-06-01,Combined NewsLens Risk Parity,Materials,0.08561402386446212
+2021-06-01,Combined NewsLens Risk Parity,RealEstate,0.09799138641567746
+2021-06-01,Combined NewsLens Risk Parity,Tech,0.07706397133287395
+2021-06-01,Combined NewsLens Risk Parity,Utilities,0.10320484058979688
+2021-07-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-07-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-07-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-07-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-07-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-07-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-07-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-07-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-07-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-07-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-07-01,Combined Maximum Sharpe,Comm,0.09427227340885092
+2021-07-01,Combined Maximum Sharpe,Consumer,0.0067268131315606355
+2021-07-01,Combined Maximum Sharpe,Energy,1.1578125724569328e-16
+2021-07-01,Combined Maximum Sharpe,Financials,4.97553768307252e-16
+2021-07-01,Combined Maximum Sharpe,Healthcare,0.019422253821740506
+2021-07-01,Combined Maximum Sharpe,Industrials,0.11999999999999987
+2021-07-01,Combined Maximum Sharpe,Materials,0.1632831061674471
+2021-07-01,Combined Maximum Sharpe,RealEstate,0.11999999999999895
+2021-07-01,Combined Maximum Sharpe,Tech,0.12025442755898699
+2021-07-01,Combined Maximum Sharpe,Utilities,2.241420929066824e-17
+2021-07-01,Combined Minimum Variance,Comm,0.22104743399959542
+2021-07-01,Combined Minimum Variance,Consumer,0.1502296439892209
+2021-07-01,Combined Minimum Variance,Energy,1.3815509766691663e-18
+2021-07-01,Combined Minimum Variance,Financials,2.2851838052345455e-18
+2021-07-01,Combined Minimum Variance,Healthcare,0.26483025908431895
+2021-07-01,Combined Minimum Variance,Industrials,0.0983395589006634
+2021-07-01,Combined Minimum Variance,Materials,0.09883292742027902
+2021-07-01,Combined Minimum Variance,RealEstate,0.07636322184404382
+2021-07-01,Combined Minimum Variance,Tech,0.005397233257348583
+2021-07-01,Combined Minimum Variance,Utilities,0.08239656311189367
+2021-07-01,Combined NewsLens Breadth-Sentiment,Comm,0.0962634458998111
+2021-07-01,Combined NewsLens Breadth-Sentiment,Consumer,0.08378140730195943
+2021-07-01,Combined NewsLens Breadth-Sentiment,Energy,0.07856005100110988
+2021-07-01,Combined NewsLens Breadth-Sentiment,Financials,0.09589694382031431
+2021-07-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11737412385231001
+2021-07-01,Combined NewsLens Breadth-Sentiment,Industrials,0.09198170988805279
+2021-07-01,Combined NewsLens Breadth-Sentiment,Materials,0.08789262816575837
+2021-07-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09372979695378367
+2021-07-01,Combined NewsLens Breadth-Sentiment,Tech,0.08279068503656241
+2021-07-01,Combined NewsLens Breadth-Sentiment,Utilities,0.099632933210999
+2021-07-01,Combined NewsLens Risk Parity,Comm,0.1092814272717682
+2021-07-01,Combined NewsLens Risk Parity,Consumer,0.10875975601760082
+2021-07-01,Combined NewsLens Risk Parity,Energy,0.06118903170592478
+2021-07-01,Combined NewsLens Risk Parity,Financials,0.08114462543480462
+2021-07-01,Combined NewsLens Risk Parity,Healthcare,0.11800447516792857
+2021-07-01,Combined NewsLens Risk Parity,Industrials,0.08637425326719624
+2021-07-01,Combined NewsLens Risk Parity,Materials,0.085572513367444
+2021-07-01,Combined NewsLens Risk Parity,RealEstate,0.09853724704808953
+2021-07-01,Combined NewsLens Risk Parity,Tech,0.07732485550726298
+2021-07-01,Combined NewsLens Risk Parity,Utilities,0.10361867644994052
+2021-08-02,Combined Equal Weight,Comm,0.08333333333333333
+2021-08-02,Combined Equal Weight,Consumer,0.08333333333333333
+2021-08-02,Combined Equal Weight,Energy,0.08333333333333333
+2021-08-02,Combined Equal Weight,Financials,0.08333333333333333
+2021-08-02,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-08-02,Combined Equal Weight,Industrials,0.08333333333333333
+2021-08-02,Combined Equal Weight,Materials,0.08333333333333333
+2021-08-02,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-08-02,Combined Equal Weight,Tech,0.08333333333333333
+2021-08-02,Combined Equal Weight,Utilities,0.08333333333333333
+2021-08-02,Combined Maximum Sharpe,Comm,0.021179119884886743
+2021-08-02,Combined Maximum Sharpe,Consumer,0.03889380553204545
+2021-08-02,Combined Maximum Sharpe,Energy,3.583779561588043e-17
+2021-08-02,Combined Maximum Sharpe,Financials,1.4912783705449203e-17
+2021-08-02,Combined Maximum Sharpe,Healthcare,0.008801622446170101
+2021-08-02,Combined Maximum Sharpe,Industrials,0.11999999999999993
+2021-08-02,Combined Maximum Sharpe,Materials,0.1829203116960611
+2021-08-02,Combined Maximum Sharpe,RealEstate,0.11999999999999993
+2021-08-02,Combined Maximum Sharpe,Tech,0.16117948487455006
+2021-08-02,Combined Maximum Sharpe,Utilities,9.135627888384847e-17
+2021-08-02,Combined Minimum Variance,Comm,0.21322494638006312
+2021-08-02,Combined Minimum Variance,Consumer,0.1474860045900499
+2021-08-02,Combined Minimum Variance,Energy,0.0013494959004020043
+2021-08-02,Combined Minimum Variance,Financials,0.0031638349810509288
+2021-08-02,Combined Minimum Variance,Healthcare,0.25344054359610796
+2021-08-02,Combined Minimum Variance,Industrials,0.09609959538600332
+2021-08-02,Combined Minimum Variance,Materials,0.09474847383128576
+2021-08-02,Combined Minimum Variance,RealEstate,0.08092616090085483
+2021-08-02,Combined Minimum Variance,Tech,0.009566532860693186
+2021-08-02,Combined Minimum Variance,Utilities,0.09674254027284547
+2021-08-02,Combined NewsLens Breadth-Sentiment,Comm,0.12391163521791991
+2021-08-02,Combined NewsLens Breadth-Sentiment,Consumer,0.11830443742514843
+2021-08-02,Combined NewsLens Breadth-Sentiment,Energy,0.04946765463436716
+2021-08-02,Combined NewsLens Breadth-Sentiment,Financials,0.07905664999511086
+2021-08-02,Combined NewsLens Breadth-Sentiment,Healthcare,0.10867118734561171
+2021-08-02,Combined NewsLens Breadth-Sentiment,Industrials,0.07659990591838356
+2021-08-02,Combined NewsLens Breadth-Sentiment,Materials,0.07949122865165911
+2021-08-02,Combined NewsLens Breadth-Sentiment,RealEstate,0.09614546974351722
+2021-08-02,Combined NewsLens Breadth-Sentiment,Tech,0.07698815941908507
+2021-08-02,Combined NewsLens Breadth-Sentiment,Utilities,0.12173474408676752
+2021-08-02,Combined NewsLens Risk Parity,Comm,0.10944815054669027
+2021-08-02,Combined NewsLens Risk Parity,Consumer,0.10888350279719013
+2021-08-02,Combined NewsLens Risk Parity,Energy,0.06107155722793392
+2021-08-02,Combined NewsLens Risk Parity,Financials,0.08094221785265052
+2021-08-02,Combined NewsLens Risk Parity,Healthcare,0.11830452786876461
+2021-08-02,Combined NewsLens Risk Parity,Industrials,0.0861052817981267
+2021-08-02,Combined NewsLens Risk Parity,Materials,0.08547816430457195
+2021-08-02,Combined NewsLens Risk Parity,RealEstate,0.09879169381219378
+2021-08-02,Combined NewsLens Risk Parity,Tech,0.07715989932873651
+2021-08-02,Combined NewsLens Risk Parity,Utilities,0.10389029795552465
+2021-09-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-09-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-09-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-09-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-09-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-09-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-09-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-09-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-09-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-09-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-09-01,Combined Maximum Sharpe,Comm,7.554651709764855e-17
+2021-09-01,Combined Maximum Sharpe,Consumer,0.0004112645799148157
+2021-09-01,Combined Maximum Sharpe,Energy,4.387963940746748e-17
+2021-09-01,Combined Maximum Sharpe,Financials,0.0
+2021-09-01,Combined Maximum Sharpe,Healthcare,0.07404994452631362
+2021-09-01,Combined Maximum Sharpe,Industrials,0.12000000000000016
+2021-09-01,Combined Maximum Sharpe,Materials,0.18655135885271118
+2021-09-01,Combined Maximum Sharpe,RealEstate,0.12000000000000004
+2021-09-01,Combined Maximum Sharpe,Tech,0.15585143080693636
+2021-09-01,Combined Maximum Sharpe,Utilities,1.5443519431887287e-16
+2021-09-01,Combined Minimum Variance,Comm,0.20333020950798128
+2021-09-01,Combined Minimum Variance,Consumer,0.14548142599028
+2021-09-01,Combined Minimum Variance,Energy,0.004015969383850808
+2021-09-01,Combined Minimum Variance,Financials,0.007509549749146178
+2021-09-01,Combined Minimum Variance,Healthcare,0.2376772058880234
+2021-09-01,Combined Minimum Variance,Industrials,0.09312094496946076
+2021-09-01,Combined Minimum Variance,Materials,0.0887081573928721
+2021-09-01,Combined Minimum Variance,RealEstate,0.09089769620933986
+2021-09-01,Combined Minimum Variance,Tech,0.014108622412667662
+2021-09-01,Combined Minimum Variance,Utilities,0.11080718171993259
+2021-09-01,Combined NewsLens Breadth-Sentiment,Comm,0.10055017096602206
+2021-09-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10224211164359569
+2021-09-01,Combined NewsLens Breadth-Sentiment,Energy,0.06602709458738104
+2021-09-01,Combined NewsLens Breadth-Sentiment,Financials,0.08917502645369718
+2021-09-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.12144118677067259
+2021-09-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08519451774284884
+2021-09-01,Combined NewsLens Breadth-Sentiment,Materials,0.10752040667941348
+2021-09-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08466974240450797
+2021-09-01,Combined NewsLens Breadth-Sentiment,Tech,0.07725437313710279
+2021-09-01,Combined NewsLens Breadth-Sentiment,Utilities,0.09589100736174358
+2021-09-01,Combined NewsLens Risk Parity,Comm,0.10942733308976364
+2021-09-01,Combined NewsLens Risk Parity,Consumer,0.10911939704687357
+2021-09-01,Combined NewsLens Risk Parity,Energy,0.06107639833714708
+2021-09-01,Combined NewsLens Risk Parity,Financials,0.08101253485944468
+2021-09-01,Combined NewsLens Risk Parity,Healthcare,0.11817635702469341
+2021-09-01,Combined NewsLens Risk Parity,Industrials,0.08620208670928856
+2021-09-01,Combined NewsLens Risk Parity,Materials,0.08513037212179418
+2021-09-01,Combined NewsLens Risk Parity,RealEstate,0.09907902147148023
+2021-09-01,Combined NewsLens Risk Parity,Tech,0.07714042138546698
+2021-09-01,Combined NewsLens Risk Parity,Utilities,0.10432305747682397
+2021-10-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-10-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-10-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-10-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-10-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-10-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-10-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-10-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-10-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-10-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-10-01,Combined Maximum Sharpe,Comm,1.5075082371653872e-16
+2021-10-01,Combined Maximum Sharpe,Consumer,2.2012866948932106e-16
+2021-10-01,Combined Maximum Sharpe,Energy,1.5579385719176038e-17
+2021-10-01,Combined Maximum Sharpe,Financials,0.04454641791587379
+2021-10-01,Combined Maximum Sharpe,Healthcare,0.050670586776557475
+2021-10-01,Combined Maximum Sharpe,Industrials,0.11999999999999976
+2021-10-01,Combined Maximum Sharpe,Materials,0.1377983536177961
+2021-10-01,Combined Maximum Sharpe,RealEstate,0.11999999999999998
+2021-10-01,Combined Maximum Sharpe,Tech,0.1781891929093706
+2021-10-01,Combined Maximum Sharpe,Utilities,4.902140449178343e-17
+2021-10-01,Combined Minimum Variance,Comm,0.20311712217805092
+2021-10-01,Combined Minimum Variance,Consumer,0.14636916485304705
+2021-10-01,Combined Minimum Variance,Energy,0.004209548294687435
+2021-10-01,Combined Minimum Variance,Financials,0.008219599715995002
+2021-10-01,Combined Minimum Variance,Healthcare,0.2368434987847891
+2021-10-01,Combined Minimum Variance,Industrials,0.09185742103807906
+2021-10-01,Combined Minimum Variance,Materials,0.08846356208264491
+2021-10-01,Combined Minimum Variance,RealEstate,0.0916903389652722
+2021-10-01,Combined Minimum Variance,Tech,0.01470370650726159
+2021-10-01,Combined Minimum Variance,Utilities,0.11221403255793408
+2021-10-01,Combined NewsLens Breadth-Sentiment,Comm,0.08600544163240716
+2021-10-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11147340407854295
+2021-10-01,Combined NewsLens Breadth-Sentiment,Energy,0.08036680022668058
+2021-10-01,Combined NewsLens Breadth-Sentiment,Financials,0.0781963538310487
+2021-10-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11385155331267643
+2021-10-01,Combined NewsLens Breadth-Sentiment,Industrials,0.0924748201495727
+2021-10-01,Combined NewsLens Breadth-Sentiment,Materials,0.07930786716565805
+2021-10-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09355156255124958
+2021-10-01,Combined NewsLens Breadth-Sentiment,Tech,0.08297470919770476
+2021-10-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1099200576826711
+2021-10-01,Combined NewsLens Risk Parity,Comm,0.10904031467918282
+2021-10-01,Combined NewsLens Risk Parity,Consumer,0.10940614865779537
+2021-10-01,Combined NewsLens Risk Parity,Energy,0.061134884166498545
+2021-10-01,Combined NewsLens Risk Parity,Financials,0.08121925437357473
+2021-10-01,Combined NewsLens Risk Parity,Healthcare,0.11808138440375368
+2021-10-01,Combined NewsLens Risk Parity,Industrials,0.0862010367556868
+2021-10-01,Combined NewsLens Risk Parity,Materials,0.08516009394774993
+2021-10-01,Combined NewsLens Risk Parity,RealEstate,0.09933702712169853
+2021-10-01,Combined NewsLens Risk Parity,Tech,0.07735119093309424
+2021-10-01,Combined NewsLens Risk Parity,Utilities,0.10472237091691315
+2021-11-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-11-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-11-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-11-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-11-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-11-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-11-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-11-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-11-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-11-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-11-01,Combined Maximum Sharpe,Comm,2.254931739491497e-17
+2021-11-01,Combined Maximum Sharpe,Consumer,0.022635201637450815
+2021-11-01,Combined Maximum Sharpe,Energy,5.695785710549367e-17
+2021-11-01,Combined Maximum Sharpe,Financials,1.3375924157008371e-15
+2021-11-01,Combined Maximum Sharpe,Healthcare,0.05643677935254304
+2021-11-01,Combined Maximum Sharpe,Industrials,0.11999999999999994
+2021-11-01,Combined Maximum Sharpe,Materials,0.1346338702453268
+2021-11-01,Combined Maximum Sharpe,RealEstate,0.11999999999999952
+2021-11-01,Combined Maximum Sharpe,Tech,0.19756763440446126
+2021-11-01,Combined Maximum Sharpe,Utilities,4.337013756958109e-17
+2021-11-01,Combined Minimum Variance,Comm,0.20182914158309784
+2021-11-01,Combined Minimum Variance,Consumer,0.14759058689604765
+2021-11-01,Combined Minimum Variance,Energy,0.004128137505639137
+2021-11-01,Combined Minimum Variance,Financials,0.0075227637071881275
+2021-11-01,Combined Minimum Variance,Healthcare,0.23523484250378182
+2021-11-01,Combined Minimum Variance,Industrials,0.0906417980948735
+2021-11-01,Combined Minimum Variance,Materials,0.0891001201480276
+2021-11-01,Combined Minimum Variance,RealEstate,0.09280033509472184
+2021-11-01,Combined Minimum Variance,Tech,0.01569198913030325
+2021-11-01,Combined Minimum Variance,Utilities,0.11336732290260343
+2021-11-01,Combined NewsLens Breadth-Sentiment,Comm,0.10447066125955011
+2021-11-01,Combined NewsLens Breadth-Sentiment,Consumer,0.12741642046279955
+2021-11-01,Combined NewsLens Breadth-Sentiment,Energy,0.053743529153189265
+2021-11-01,Combined NewsLens Breadth-Sentiment,Financials,0.08468415338359161
+2021-11-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11124374582908597
+2021-11-01,Combined NewsLens Breadth-Sentiment,Industrials,0.09015653147842922
+2021-11-01,Combined NewsLens Breadth-Sentiment,Materials,0.07954137598650343
+2021-11-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09251892232227116
+2021-11-01,Combined NewsLens Breadth-Sentiment,Tech,0.09120221479368845
+2021-11-01,Combined NewsLens Breadth-Sentiment,Utilities,0.09412664738040831
+2021-11-01,Combined NewsLens Risk Parity,Comm,0.10845820642871867
+2021-11-01,Combined NewsLens Risk Parity,Consumer,0.10976137618139312
+2021-11-01,Combined NewsLens Risk Parity,Energy,0.06143650751408962
+2021-11-01,Combined NewsLens Risk Parity,Financials,0.08124499889061933
+2021-11-01,Combined NewsLens Risk Parity,Healthcare,0.117008666550689
+2021-11-01,Combined NewsLens Risk Parity,Industrials,0.08632875021491183
+2021-11-01,Combined NewsLens Risk Parity,Materials,0.08531536686723956
+2021-11-01,Combined NewsLens Risk Parity,RealEstate,0.09959332881087271
+2021-11-01,Combined NewsLens Risk Parity,Tech,0.07732281538705842
+2021-11-01,Combined NewsLens Risk Parity,Utilities,0.10516270516765922
+2021-12-01,Combined Equal Weight,Comm,0.08333333333333333
+2021-12-01,Combined Equal Weight,Consumer,0.08333333333333333
+2021-12-01,Combined Equal Weight,Energy,0.08333333333333333
+2021-12-01,Combined Equal Weight,Financials,0.08333333333333333
+2021-12-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2021-12-01,Combined Equal Weight,Industrials,0.08333333333333333
+2021-12-01,Combined Equal Weight,Materials,0.08333333333333333
+2021-12-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2021-12-01,Combined Equal Weight,Tech,0.08333333333333333
+2021-12-01,Combined Equal Weight,Utilities,0.08333333333333333
+2021-12-01,Combined Maximum Sharpe,Comm,2.0095437614113825e-17
+2021-12-01,Combined Maximum Sharpe,Consumer,0.027549934019823526
+2021-12-01,Combined Maximum Sharpe,Energy,9.985943924081586e-17
+2021-12-01,Combined Maximum Sharpe,Financials,2.1495892125879717e-16
+2021-12-01,Combined Maximum Sharpe,Healthcare,0.028350150557534516
+2021-12-01,Combined Maximum Sharpe,Industrials,0.11999999999999914
+2021-12-01,Combined Maximum Sharpe,Materials,0.11979277049466007
+2021-12-01,Combined Maximum Sharpe,RealEstate,0.11999999999999948
+2021-12-01,Combined Maximum Sharpe,Tech,0.24000000000000032
+2021-12-01,Combined Maximum Sharpe,Utilities,2.1007071692050805e-16
+2021-12-01,Combined Minimum Variance,Comm,0.20347126176329838
+2021-12-01,Combined Minimum Variance,Consumer,0.14864329319278913
+2021-12-01,Combined Minimum Variance,Energy,0.003107672116044019
+2021-12-01,Combined Minimum Variance,Financials,0.006935144212307184
+2021-12-01,Combined Minimum Variance,Healthcare,0.2391785873466917
+2021-12-01,Combined Minimum Variance,Industrials,0.09079756508494749
+2021-12-01,Combined Minimum Variance,Materials,0.09124792495293037
+2021-12-01,Combined Minimum Variance,RealEstate,0.09070352840790273
+2021-12-01,Combined Minimum Variance,Tech,0.013375631692877648
+2021-12-01,Combined Minimum Variance,Utilities,0.1116924407029253
+2021-12-01,Combined NewsLens Breadth-Sentiment,Comm,0.10514675872606627
+2021-12-01,Combined NewsLens Breadth-Sentiment,Consumer,0.09636844943601437
+2021-12-01,Combined NewsLens Breadth-Sentiment,Energy,0.061788253917905954
+2021-12-01,Combined NewsLens Breadth-Sentiment,Financials,0.08743765295834073
+2021-12-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.1151461127203792
+2021-12-01,Combined NewsLens Breadth-Sentiment,Industrials,0.07679104913757223
+2021-12-01,Combined NewsLens Breadth-Sentiment,Materials,0.08277089522335075
+2021-12-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09636849313547016
+2021-12-01,Combined NewsLens Breadth-Sentiment,Tech,0.10217202407468332
+2021-12-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1028845467774433
+2021-12-01,Combined NewsLens Risk Parity,Comm,0.10809205344373131
+2021-12-01,Combined NewsLens Risk Parity,Consumer,0.1099153614260289
+2021-12-01,Combined NewsLens Risk Parity,Energy,0.061733432267770304
+2021-12-01,Combined NewsLens Risk Parity,Financials,0.08135710594664014
+2021-12-01,Combined NewsLens Risk Parity,Healthcare,0.11626103715056783
+2021-12-01,Combined NewsLens Risk Parity,Industrials,0.0866323663753391
+2021-12-01,Combined NewsLens Risk Parity,Materials,0.08536776178913526
+2021-12-01,Combined NewsLens Risk Parity,RealEstate,0.10010482553474354
+2021-12-01,Combined NewsLens Risk Parity,Tech,0.07642272878898934
+2021-12-01,Combined NewsLens Risk Parity,Utilities,0.10574247830840469
+2022-01-03,Combined Equal Weight,Comm,0.08333333333333333
+2022-01-03,Combined Equal Weight,Consumer,0.08333333333333333
+2022-01-03,Combined Equal Weight,Energy,0.08333333333333333
+2022-01-03,Combined Equal Weight,Financials,0.08333333333333333
+2022-01-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-01-03,Combined Equal Weight,Industrials,0.08333333333333333
+2022-01-03,Combined Equal Weight,Materials,0.08333333333333333
+2022-01-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-01-03,Combined Equal Weight,Tech,0.08333333333333333
+2022-01-03,Combined Equal Weight,Utilities,0.08333333333333333
+2022-01-03,Combined Maximum Sharpe,Comm,6.768822540026341e-17
+2022-01-03,Combined Maximum Sharpe,Consumer,1.3180682695182243e-16
+2022-01-03,Combined Maximum Sharpe,Energy,6.604294027382115e-17
+2022-01-03,Combined Maximum Sharpe,Financials,2.6268254567148813e-17
+2022-01-03,Combined Maximum Sharpe,Healthcare,0.12288323620582821
+2022-01-03,Combined Maximum Sharpe,Industrials,0.12000000000000002
+2022-01-03,Combined Maximum Sharpe,Materials,0.17336671472085072
+2022-01-03,Combined Maximum Sharpe,RealEstate,0.13032283622046217
+2022-01-03,Combined Maximum Sharpe,Tech,0.19330188307216173
+2022-01-03,Combined Maximum Sharpe,Utilities,1.5800501337701175e-17
+2022-01-03,Combined Minimum Variance,Comm,0.20032740997823503
+2022-01-03,Combined Minimum Variance,Consumer,0.1473299128363783
+2022-01-03,Combined Minimum Variance,Energy,0.00391501441220583
+2022-01-03,Combined Minimum Variance,Financials,0.00711442464142911
+2022-01-03,Combined Minimum Variance,Healthcare,0.23702337596023015
+2022-01-03,Combined Minimum Variance,Industrials,0.08941660388899467
+2022-01-03,Combined Minimum Variance,Materials,0.09014161594506041
+2022-01-03,Combined Minimum Variance,RealEstate,0.09358147943545884
+2022-01-03,Combined Minimum Variance,Tech,0.01431486090604794
+2022-01-03,Combined Minimum Variance,Utilities,0.11573608499456296
+2022-01-03,Combined NewsLens Breadth-Sentiment,Comm,0.11148397375039631
+2022-01-03,Combined NewsLens Breadth-Sentiment,Consumer,0.11449612981932607
+2022-01-03,Combined NewsLens Breadth-Sentiment,Energy,0.056473525907400846
+2022-01-03,Combined NewsLens Breadth-Sentiment,Financials,0.08437955260741715
+2022-01-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.11771219598586201
+2022-01-03,Combined NewsLens Breadth-Sentiment,Industrials,0.08001968858307124
+2022-01-03,Combined NewsLens Breadth-Sentiment,Materials,0.08819741198461674
+2022-01-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.10951744173197767
+2022-01-03,Combined NewsLens Breadth-Sentiment,Tech,0.05839124383177827
+2022-01-03,Combined NewsLens Breadth-Sentiment,Utilities,0.10857361267958157
+2022-01-03,Combined NewsLens Risk Parity,Comm,0.1075102350044236
+2022-01-03,Combined NewsLens Risk Parity,Consumer,0.10978684963756481
+2022-01-03,Combined NewsLens Risk Parity,Energy,0.06210686286807145
+2022-01-03,Combined NewsLens Risk Parity,Financials,0.0814783554984135
+2022-01-03,Combined NewsLens Risk Parity,Healthcare,0.11672649503125704
+2022-01-03,Combined NewsLens Risk Parity,Industrials,0.08688014512619874
+2022-01-03,Combined NewsLens Risk Parity,Materials,0.08522564533899245
+2022-01-03,Combined NewsLens Risk Parity,RealEstate,0.10039204443540284
+2022-01-03,Combined NewsLens Risk Parity,Tech,0.07523170768438944
+2022-01-03,Combined NewsLens Risk Parity,Utilities,0.10629049727773522
+2022-02-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-02-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-02-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-02-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-02-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-02-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-02-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-02-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-02-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-02-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-02-01,Combined Maximum Sharpe,Comm,1.910412552979194e-16
+2022-02-01,Combined Maximum Sharpe,Consumer,7.92989135628141e-17
+2022-02-01,Combined Maximum Sharpe,Energy,4.224403080281774e-17
+2022-02-01,Combined Maximum Sharpe,Financials,0.03008358857246466
+2022-02-01,Combined Maximum Sharpe,Healthcare,0.11999999999999994
+2022-02-01,Combined Maximum Sharpe,Industrials,0.11999999999999988
+2022-02-01,Combined Maximum Sharpe,Materials,0.16341727527622998
+2022-02-01,Combined Maximum Sharpe,RealEstate,0.16126591687120098
+2022-02-01,Combined Maximum Sharpe,Tech,0.14557216296909875
+2022-02-01,Combined Maximum Sharpe,Utilities,1.4164498606286312e-16
+2022-02-01,Combined Minimum Variance,Comm,0.19859192375117746
+2022-02-01,Combined Minimum Variance,Consumer,0.1469546558143305
+2022-02-01,Combined Minimum Variance,Energy,0.004823011808049658
+2022-02-01,Combined Minimum Variance,Financials,0.006186409993716606
+2022-02-01,Combined Minimum Variance,Healthcare,0.23923807336059053
+2022-02-01,Combined Minimum Variance,Industrials,0.09123658907104826
+2022-02-01,Combined Minimum Variance,Materials,0.09061595303587014
+2022-02-01,Combined Minimum Variance,RealEstate,0.0918838573234044
+2022-02-01,Combined Minimum Variance,Tech,0.012791442711511378
+2022-02-01,Combined Minimum Variance,Utilities,0.11755572912751307
+2022-02-01,Combined NewsLens Breadth-Sentiment,Comm,0.0828352839548731
+2022-02-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10967297517267902
+2022-02-01,Combined NewsLens Breadth-Sentiment,Energy,0.06697132654927004
+2022-02-01,Combined NewsLens Breadth-Sentiment,Financials,0.07770066731847594
+2022-02-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.14033123993039565
+2022-02-01,Combined NewsLens Breadth-Sentiment,Industrials,0.10410821073731938
+2022-02-01,Combined NewsLens Breadth-Sentiment,Materials,0.0722030443738356
+2022-02-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08312691977846728
+2022-02-01,Combined NewsLens Breadth-Sentiment,Tech,0.08756326491339111
+2022-02-01,Combined NewsLens Breadth-Sentiment,Utilities,0.10984963870365252
+2022-02-01,Combined NewsLens Risk Parity,Comm,0.10591318120912538
+2022-02-01,Combined NewsLens Risk Parity,Consumer,0.11025496295851912
+2022-02-01,Combined NewsLens Risk Parity,Energy,0.06242719908985384
+2022-02-01,Combined NewsLens Risk Parity,Financials,0.08121677183659431
+2022-02-01,Combined NewsLens Risk Parity,Healthcare,0.1174546138067713
+2022-02-01,Combined NewsLens Risk Parity,Industrials,0.08713661827780399
+2022-02-01,Combined NewsLens Risk Parity,Materials,0.08530582223792266
+2022-02-01,Combined NewsLens Risk Parity,RealEstate,0.10025776911537325
+2022-02-01,Combined NewsLens Risk Parity,Tech,0.07466590156986679
+2022-02-01,Combined NewsLens Risk Parity,Utilities,0.10669554027603796
+2022-03-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-03-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-03-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-03-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-03-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-03-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-03-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-03-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-03-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-03-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-03-01,Combined Maximum Sharpe,Comm,9.704062162349352e-17
+2022-03-01,Combined Maximum Sharpe,Consumer,4.5491750131635635e-17
+2022-03-01,Combined Maximum Sharpe,Energy,1.4263794152731282e-16
+2022-03-01,Combined Maximum Sharpe,Financials,5.1615509156400254e-17
+2022-03-01,Combined Maximum Sharpe,Healthcare,0.11999999999999988
+2022-03-01,Combined Maximum Sharpe,Industrials,0.1199999999999999
+2022-03-01,Combined Maximum Sharpe,Materials,0.23999999999999977
+2022-03-01,Combined Maximum Sharpe,RealEstate,0.11999999999999987
+2022-03-01,Combined Maximum Sharpe,Tech,0.14369538856406644
+2022-03-01,Combined Maximum Sharpe,Utilities,4.234120323324597e-17
+2022-03-01,Combined Minimum Variance,Comm,0.1898807889671949
+2022-03-01,Combined Minimum Variance,Consumer,0.14611826571388814
+2022-03-01,Combined Minimum Variance,Energy,0.007798636076575199
+2022-03-01,Combined Minimum Variance,Financials,0.009599395034923054
+2022-03-01,Combined Minimum Variance,Healthcare,0.2245750325462547
+2022-03-01,Combined Minimum Variance,Industrials,0.08706050808237975
+2022-03-01,Combined Minimum Variance,Materials,0.08617787775403221
+2022-03-01,Combined Minimum Variance,RealEstate,0.10140082502633671
+2022-03-01,Combined Minimum Variance,Tech,0.020851975191615617
+2022-03-01,Combined Minimum Variance,Utilities,0.12529973058410296
+2022-03-01,Combined NewsLens Breadth-Sentiment,Comm,0.11635764442373102
+2022-03-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10804757366058049
+2022-03-01,Combined NewsLens Breadth-Sentiment,Energy,0.0712640384768114
+2022-03-01,Combined NewsLens Breadth-Sentiment,Financials,0.09070820637639633
+2022-03-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.10582978157975054
+2022-03-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08167086870237344
+2022-03-01,Combined NewsLens Breadth-Sentiment,Materials,0.07351582865001349
+2022-03-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.11651366348184297
+2022-03-01,Combined NewsLens Breadth-Sentiment,Tech,0.07627947279181185
+2022-03-01,Combined NewsLens Breadth-Sentiment,Utilities,0.0928405047419401
+2022-03-01,Combined NewsLens Risk Parity,Comm,0.10555994187914741
+2022-03-01,Combined NewsLens Risk Parity,Consumer,0.11057632493585155
+2022-03-01,Combined NewsLens Risk Parity,Energy,0.06278261123909258
+2022-03-01,Combined NewsLens Risk Parity,Financials,0.08170048945334706
+2022-03-01,Combined NewsLens Risk Parity,Healthcare,0.1174217016314149
+2022-03-01,Combined NewsLens Risk Parity,Industrials,0.08661174790169127
+2022-03-01,Combined NewsLens Risk Parity,Materials,0.08517724673780921
+2022-03-01,Combined NewsLens Risk Parity,RealEstate,0.10046113006923152
+2022-03-01,Combined NewsLens Risk Parity,Tech,0.0738979681316879
+2022-03-01,Combined NewsLens Risk Parity,Utilities,0.1070974627001616
+2022-04-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-04-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-04-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-04-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-04-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-04-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-04-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-04-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-04-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-04-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-04-01,Combined Maximum Sharpe,Comm,1.0810343410584412e-16
+2022-04-01,Combined Maximum Sharpe,Consumer,7.802002613712911e-17
+2022-04-01,Combined Maximum Sharpe,Energy,0.0008607482080475716
+2022-04-01,Combined Maximum Sharpe,Financials,2.406030991942379e-16
+2022-04-01,Combined Maximum Sharpe,Healthcare,0.11999999999999998
+2022-04-01,Combined Maximum Sharpe,Industrials,0.11999999999999988
+2022-04-01,Combined Maximum Sharpe,Materials,0.23999999999999982
+2022-04-01,Combined Maximum Sharpe,RealEstate,0.1471014714226962
+2022-04-01,Combined Maximum Sharpe,Tech,0.11999999999999987
+2022-04-01,Combined Maximum Sharpe,Utilities,6.0333689701348e-17
+2022-04-01,Combined Minimum Variance,Comm,0.1868059140851502
+2022-04-01,Combined Minimum Variance,Consumer,0.14135027901179753
+2022-04-01,Combined Minimum Variance,Energy,0.010439100201486442
+2022-04-01,Combined Minimum Variance,Financials,0.009793587477253833
+2022-04-01,Combined Minimum Variance,Healthcare,0.22147371502602498
+2022-04-01,Combined Minimum Variance,Industrials,0.08632650377229488
+2022-04-01,Combined Minimum Variance,Materials,0.08560005287046123
+2022-04-01,Combined Minimum Variance,RealEstate,0.10474423590667573
+2022-04-01,Combined Minimum Variance,Tech,0.01987323739909021
+2022-04-01,Combined Minimum Variance,Utilities,0.13220067746972772
+2022-04-01,Combined NewsLens Breadth-Sentiment,Comm,0.09765997884082558
+2022-04-01,Combined NewsLens Breadth-Sentiment,Consumer,0.08792348989931827
+2022-04-01,Combined NewsLens Breadth-Sentiment,Energy,0.06790348011256041
+2022-04-01,Combined NewsLens Breadth-Sentiment,Financials,0.06033680282929749
+2022-04-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.1458596610732104
+2022-04-01,Combined NewsLens Breadth-Sentiment,Industrials,0.06898299213522
+2022-04-01,Combined NewsLens Breadth-Sentiment,Materials,0.09094519794388262
+2022-04-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09693834997564814
+2022-04-01,Combined NewsLens Breadth-Sentiment,Tech,0.08218914425560636
+2022-04-01,Combined NewsLens Breadth-Sentiment,Utilities,0.13296478451117047
+2022-04-01,Combined NewsLens Risk Parity,Comm,0.10598064403286245
+2022-04-01,Combined NewsLens Risk Parity,Consumer,0.10983189941608838
+2022-04-01,Combined NewsLens Risk Parity,Energy,0.0626170674073425
+2022-04-01,Combined NewsLens Risk Parity,Financials,0.08145048282491268
+2022-04-01,Combined NewsLens Risk Parity,Healthcare,0.11814023211706298
+2022-04-01,Combined NewsLens Risk Parity,Industrials,0.08663867764324665
+2022-04-01,Combined NewsLens Risk Parity,Materials,0.08479569224287081
+2022-04-01,Combined NewsLens Risk Parity,RealEstate,0.10094013060261908
+2022-04-01,Combined NewsLens Risk Parity,Tech,0.07276299939434416
+2022-04-01,Combined NewsLens Risk Parity,Utilities,0.10769592079101621
+2022-05-02,Combined Equal Weight,Comm,0.08333333333333333
+2022-05-02,Combined Equal Weight,Consumer,0.08333333333333333
+2022-05-02,Combined Equal Weight,Energy,0.08333333333333333
+2022-05-02,Combined Equal Weight,Financials,0.08333333333333333
+2022-05-02,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-05-02,Combined Equal Weight,Industrials,0.08333333333333333
+2022-05-02,Combined Equal Weight,Materials,0.08333333333333333
+2022-05-02,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-05-02,Combined Equal Weight,Tech,0.08333333333333333
+2022-05-02,Combined Equal Weight,Utilities,0.08333333333333333
+2022-05-02,Combined Maximum Sharpe,Comm,5.717845009492698e-18
+2022-05-02,Combined Maximum Sharpe,Consumer,5.608228949580769e-17
+2022-05-02,Combined Maximum Sharpe,Energy,0.005460739443589052
+2022-05-02,Combined Maximum Sharpe,Financials,1.5162936411511562e-16
+2022-05-02,Combined Maximum Sharpe,Healthcare,0.11999999999999997
+2022-05-02,Combined Maximum Sharpe,Industrials,0.08201159343836856
+2022-05-02,Combined Maximum Sharpe,Materials,0.23999999999999935
+2022-05-02,Combined Maximum Sharpe,RealEstate,0.17970718321503598
+2022-05-02,Combined Maximum Sharpe,Tech,0.10977717801424657
+2022-05-02,Combined Maximum Sharpe,Utilities,9.373429835264473e-17
+2022-05-02,Combined Minimum Variance,Comm,0.17473470316456546
+2022-05-02,Combined Minimum Variance,Consumer,0.13651477027511466
+2022-05-02,Combined Minimum Variance,Energy,0.01268189716504828
+2022-05-02,Combined Minimum Variance,Financials,0.01462287836894785
+2022-05-02,Combined Minimum Variance,Healthcare,0.2036776859871694
+2022-05-02,Combined Minimum Variance,Industrials,0.0833766263906637
+2022-05-02,Combined Minimum Variance,Materials,0.08916739394818315
+2022-05-02,Combined Minimum Variance,RealEstate,0.11196428796434092
+2022-05-02,Combined Minimum Variance,Tech,0.03362883992103528
+2022-05-02,Combined Minimum Variance,Utilities,0.13684157193176716
+2022-05-02,Combined NewsLens Breadth-Sentiment,Comm,0.11639501647040909
+2022-05-02,Combined NewsLens Breadth-Sentiment,Consumer,0.07570388458385305
+2022-05-02,Combined NewsLens Breadth-Sentiment,Energy,0.06777280589815161
+2022-05-02,Combined NewsLens Breadth-Sentiment,Financials,0.09041524740820732
+2022-05-02,Combined NewsLens Breadth-Sentiment,Healthcare,0.13024390237351058
+2022-05-02,Combined NewsLens Breadth-Sentiment,Industrials,0.09604293292719793
+2022-05-02,Combined NewsLens Breadth-Sentiment,Materials,0.07917052055556317
+2022-05-02,Combined NewsLens Breadth-Sentiment,RealEstate,0.08557219786682439
+2022-05-02,Combined NewsLens Breadth-Sentiment,Tech,0.07734339120798683
+2022-05-02,Combined NewsLens Breadth-Sentiment,Utilities,0.11978431005413057
+2022-05-02,Combined NewsLens Risk Parity,Comm,0.10515777876593091
+2022-05-02,Combined NewsLens Risk Parity,Consumer,0.10985993820581662
+2022-05-02,Combined NewsLens Risk Parity,Energy,0.06298839497767597
+2022-05-02,Combined NewsLens Risk Parity,Financials,0.08168619991076974
+2022-05-02,Combined NewsLens Risk Parity,Healthcare,0.11789961096030555
+2022-05-02,Combined NewsLens Risk Parity,Industrials,0.08677056629273336
+2022-05-02,Combined NewsLens Risk Parity,Materials,0.08466728940936841
+2022-05-02,Combined NewsLens Risk Parity,RealEstate,0.10089147743661178
+2022-05-02,Combined NewsLens Risk Parity,Tech,0.07234270024051735
+2022-05-02,Combined NewsLens Risk Parity,Utilities,0.10821985647043797
+2022-06-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-06-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-06-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-06-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-06-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-06-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-06-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-06-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-06-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-06-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-06-01,Combined Maximum Sharpe,Comm,0.0013176292362549263
+2022-06-01,Combined Maximum Sharpe,Consumer,1.5831973467415096e-17
+2022-06-01,Combined Maximum Sharpe,Energy,0.04425206673662889
+2022-06-01,Combined Maximum Sharpe,Financials,6.845073450882165e-17
+2022-06-01,Combined Maximum Sharpe,Healthcare,0.12000000000000004
+2022-06-01,Combined Maximum Sharpe,Industrials,0.11999999999999998
+2022-06-01,Combined Maximum Sharpe,Materials,0.23999999999999977
+2022-06-01,Combined Maximum Sharpe,RealEstate,0.11999999999999991
+2022-06-01,Combined Maximum Sharpe,Tech,0.11999999999999986
+2022-06-01,Combined Maximum Sharpe,Utilities,2.24553295528489e-17
+2022-06-01,Combined Minimum Variance,Comm,0.18590922288924622
+2022-06-01,Combined Minimum Variance,Consumer,0.13668922171384262
+2022-06-01,Combined Minimum Variance,Energy,0.01012293007341308
+2022-06-01,Combined Minimum Variance,Financials,0.008490130384214555
+2022-06-01,Combined Minimum Variance,Healthcare,0.22852351871138804
+2022-06-01,Combined Minimum Variance,Industrials,0.08618820996979634
+2022-06-01,Combined Minimum Variance,Materials,0.0873815317011028
+2022-06-01,Combined Minimum Variance,RealEstate,0.10216216781682111
+2022-06-01,Combined Minimum Variance,Tech,0.015189719938545669
+2022-06-01,Combined Minimum Variance,Utilities,0.13927921923981124
+2022-06-01,Combined NewsLens Breadth-Sentiment,Comm,0.11950011184207912
+2022-06-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11375049857786534
+2022-06-01,Combined NewsLens Breadth-Sentiment,Energy,0.07067934861613828
+2022-06-01,Combined NewsLens Breadth-Sentiment,Financials,0.08102111407598905
+2022-06-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.1033714371939169
+2022-06-01,Combined NewsLens Breadth-Sentiment,Industrials,0.07990611736506414
+2022-06-01,Combined NewsLens Breadth-Sentiment,Materials,0.08409305657555222
+2022-06-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10439677727636235
+2022-06-01,Combined NewsLens Breadth-Sentiment,Tech,0.07004859212363915
+2022-06-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1100673888819749
+2022-06-01,Combined NewsLens Risk Parity,Comm,0.10481400594624275
+2022-06-01,Combined NewsLens Risk Parity,Consumer,0.10743892462579988
+2022-06-01,Combined NewsLens Risk Parity,Energy,0.06326161017796413
+2022-06-01,Combined NewsLens Risk Parity,Financials,0.0822458130346187
+2022-06-01,Combined NewsLens Risk Parity,Healthcare,0.11908443660732274
+2022-06-01,Combined NewsLens Risk Parity,Industrials,0.08702337118546549
+2022-06-01,Combined NewsLens Risk Parity,Materials,0.08490681383476423
+2022-06-01,Combined NewsLens Risk Parity,RealEstate,0.10054776691977652
+2022-06-01,Combined NewsLens Risk Parity,Tech,0.07190310000831056
+2022-06-01,Combined NewsLens Risk Parity,Utilities,0.10952071707345909
+2022-07-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-07-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-07-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-07-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-07-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-07-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-07-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-07-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-07-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-07-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-07-01,Combined Maximum Sharpe,Comm,0.06878961614657436
+2022-07-01,Combined Maximum Sharpe,Consumer,9.036821174198572e-19
+2022-07-01,Combined Maximum Sharpe,Energy,0.04485725024469023
+2022-07-01,Combined Maximum Sharpe,Financials,0.0
+2022-07-01,Combined Maximum Sharpe,Healthcare,0.12000000000000009
+2022-07-01,Combined Maximum Sharpe,Industrials,0.11999999999999973
+2022-07-01,Combined Maximum Sharpe,Materials,0.2103837294639582
+2022-07-01,Combined Maximum Sharpe,RealEstate,0.1199999999999998
+2022-07-01,Combined Maximum Sharpe,Tech,0.11895380935398338
+2022-07-01,Combined Maximum Sharpe,Utilities,1.5898993539213438e-16
+2022-07-01,Combined Minimum Variance,Comm,0.18054812620817134
+2022-07-01,Combined Minimum Variance,Consumer,0.13585774157771094
+2022-07-01,Combined Minimum Variance,Energy,0.011456207484447952
+2022-07-01,Combined Minimum Variance,Financials,0.010000827857833468
+2022-07-01,Combined Minimum Variance,Healthcare,0.22062431814239009
+2022-07-01,Combined Minimum Variance,Industrials,0.08611735872600106
+2022-07-01,Combined Minimum Variance,Materials,0.08565209972557274
+2022-07-01,Combined Minimum Variance,RealEstate,0.10602955104548478
+2022-07-01,Combined Minimum Variance,Tech,0.02076960515514234
+2022-07-01,Combined Minimum Variance,Utilities,0.14290257130451378
+2022-07-01,Combined NewsLens Breadth-Sentiment,Comm,0.08480637311127455
+2022-07-01,Combined NewsLens Breadth-Sentiment,Consumer,0.07972199307055805
+2022-07-01,Combined NewsLens Breadth-Sentiment,Energy,0.07512264439087926
+2022-07-01,Combined NewsLens Breadth-Sentiment,Financials,0.07113555893329668
+2022-07-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.13075044314453585
+2022-07-01,Combined NewsLens Breadth-Sentiment,Industrials,0.1018228998053968
+2022-07-01,Combined NewsLens Breadth-Sentiment,Materials,0.08313778563290733
+2022-07-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10103545789601043
+2022-07-01,Combined NewsLens Breadth-Sentiment,Tech,0.06826066962964449
+2022-07-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1356407358809307
+2022-07-01,Combined NewsLens Risk Parity,Comm,0.10503090521964997
+2022-07-01,Combined NewsLens Risk Parity,Consumer,0.10744804261804343
+2022-07-01,Combined NewsLens Risk Parity,Energy,0.06307914984710222
+2022-07-01,Combined NewsLens Risk Parity,Financials,0.08242228568175602
+2022-07-01,Combined NewsLens Risk Parity,Healthcare,0.11939526029418568
+2022-07-01,Combined NewsLens Risk Parity,Industrials,0.08708949957988818
+2022-07-01,Combined NewsLens Risk Parity,Materials,0.08471952755794622
+2022-07-01,Combined NewsLens Risk Parity,RealEstate,0.10017118651579908
+2022-07-01,Combined NewsLens Risk Parity,Tech,0.07164691731396676
+2022-07-01,Combined NewsLens Risk Parity,Utilities,0.10968866438232158
+2022-08-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-08-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-08-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-08-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-08-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-08-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-08-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-08-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-08-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-08-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-08-01,Combined Maximum Sharpe,Comm,0.09666712581392926
+2022-08-01,Combined Maximum Sharpe,Consumer,6.584167183548112e-17
+2022-08-01,Combined Maximum Sharpe,Energy,0.05299106485085774
+2022-08-01,Combined Maximum Sharpe,Financials,3.510831760475937e-17
+2022-08-01,Combined Maximum Sharpe,Healthcare,0.12000000000000002
+2022-08-01,Combined Maximum Sharpe,Industrials,0.11999999999999998
+2022-08-01,Combined Maximum Sharpe,Materials,0.1574017243325046
+2022-08-01,Combined Maximum Sharpe,RealEstate,0.11999999999999991
+2022-08-01,Combined Maximum Sharpe,Tech,0.1199999999999997
+2022-08-01,Combined Maximum Sharpe,Utilities,5.762200376440156e-17
+2022-08-01,Combined Minimum Variance,Comm,0.17985849970527912
+2022-08-01,Combined Minimum Variance,Consumer,0.13394415538813237
+2022-08-01,Combined Minimum Variance,Energy,0.011538326342119666
+2022-08-01,Combined Minimum Variance,Financials,0.010934555456590075
+2022-08-01,Combined Minimum Variance,Healthcare,0.21925360619173112
+2022-08-01,Combined Minimum Variance,Industrials,0.08470066537971863
+2022-08-01,Combined Minimum Variance,Materials,0.0858239780676639
+2022-08-01,Combined Minimum Variance,RealEstate,0.10690218760593764
+2022-08-01,Combined Minimum Variance,Tech,0.022772430910988305
+2022-08-01,Combined Minimum Variance,Utilities,0.14425112752809777
+2022-08-01,Combined NewsLens Breadth-Sentiment,Comm,0.09658969227658767
+2022-08-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11798282113216624
+2022-08-01,Combined NewsLens Breadth-Sentiment,Energy,0.06954049987275063
+2022-08-01,Combined NewsLens Breadth-Sentiment,Financials,0.06886478720668295
+2022-08-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.13400811225719333
+2022-08-01,Combined NewsLens Breadth-Sentiment,Industrials,0.07836842732171356
+2022-08-01,Combined NewsLens Breadth-Sentiment,Materials,0.09012566306358846
+2022-08-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.1038142784730882
+2022-08-01,Combined NewsLens Breadth-Sentiment,Tech,0.0537898518268188
+2022-08-01,Combined NewsLens Breadth-Sentiment,Utilities,0.12432244484377836
+2022-08-01,Combined NewsLens Risk Parity,Comm,0.10474966113851064
+2022-08-01,Combined NewsLens Risk Parity,Consumer,0.10709105531693981
+2022-08-01,Combined NewsLens Risk Parity,Energy,0.06317585377536265
+2022-08-01,Combined NewsLens Risk Parity,Financials,0.08277793260608285
+2022-08-01,Combined NewsLens Risk Parity,Healthcare,0.11995204016537024
+2022-08-01,Combined NewsLens Risk Parity,Industrials,0.08714115184231155
+2022-08-01,Combined NewsLens Risk Parity,Materials,0.08398701007112262
+2022-08-01,Combined NewsLens Risk Parity,RealEstate,0.10048481009391176
+2022-08-01,Combined NewsLens Risk Parity,Tech,0.07150948005618903
+2022-08-01,Combined NewsLens Risk Parity,Utilities,0.10994046362566726
+2022-09-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-09-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-09-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-09-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-09-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-09-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-09-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-09-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-09-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-09-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-09-01,Combined Maximum Sharpe,Comm,0.11999999999999993
+2022-09-01,Combined Maximum Sharpe,Consumer,4.458808898967088e-17
+2022-09-01,Combined Maximum Sharpe,Energy,0.07971740287638038
+2022-09-01,Combined Maximum Sharpe,Financials,2.8397880308726533e-18
+2022-09-01,Combined Maximum Sharpe,Healthcare,0.11999999999999988
+2022-09-01,Combined Maximum Sharpe,Industrials,0.11999999999999968
+2022-09-01,Combined Maximum Sharpe,Materials,0.11999999999999986
+2022-09-01,Combined Maximum Sharpe,RealEstate,0.11999999999999991
+2022-09-01,Combined Maximum Sharpe,Tech,0.1016971006134915
+2022-09-01,Combined Maximum Sharpe,Utilities,0.0099627130634961
+2022-09-01,Combined Minimum Variance,Comm,0.1801904827450963
+2022-09-01,Combined Minimum Variance,Consumer,0.132405440761802
+2022-09-01,Combined Minimum Variance,Energy,0.0123256733653057
+2022-09-01,Combined Minimum Variance,Financials,0.011755688229650127
+2022-09-01,Combined Minimum Variance,Healthcare,0.21884448358364214
+2022-09-01,Combined Minimum Variance,Industrials,0.08290057914651794
+2022-09-01,Combined Minimum Variance,Materials,0.084373072911625
+2022-09-01,Combined Minimum Variance,RealEstate,0.10838385531248611
+2022-09-01,Combined Minimum Variance,Tech,0.021879293080052032
+2022-09-01,Combined Minimum Variance,Utilities,0.14656744204589428
+2022-09-01,Combined NewsLens Breadth-Sentiment,Comm,0.08787831179409424
+2022-09-01,Combined NewsLens Breadth-Sentiment,Consumer,0.11630283171746292
+2022-09-01,Combined NewsLens Breadth-Sentiment,Energy,0.06564188243934091
+2022-09-01,Combined NewsLens Breadth-Sentiment,Financials,0.09011401272229791
+2022-09-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.09498795277517297
+2022-09-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08163787470351098
+2022-09-01,Combined NewsLens Breadth-Sentiment,Materials,0.07644596700999745
+2022-09-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10612261269947906
+2022-09-01,Combined NewsLens Breadth-Sentiment,Tech,0.08383989583920531
+2022-09-01,Combined NewsLens Breadth-Sentiment,Utilities,0.12579349557306593
+2022-09-01,Combined NewsLens Risk Parity,Comm,0.10461731167080734
+2022-09-01,Combined NewsLens Risk Parity,Consumer,0.10677657021638354
+2022-09-01,Combined NewsLens Risk Parity,Energy,0.06320364301636573
+2022-09-01,Combined NewsLens Risk Parity,Financials,0.08309823710935522
+2022-09-01,Combined NewsLens Risk Parity,Healthcare,0.12004461795674344
+2022-09-01,Combined NewsLens Risk Parity,Industrials,0.0866948921497063
+2022-09-01,Combined NewsLens Risk Parity,Materials,0.08388163118053438
+2022-09-01,Combined NewsLens Risk Parity,RealEstate,0.10074815888892844
+2022-09-01,Combined NewsLens Risk Parity,Tech,0.07124351036333916
+2022-09-01,Combined NewsLens Risk Parity,Utilities,0.11047498446752184
+2022-10-03,Combined Equal Weight,Comm,0.08333333333333333
+2022-10-03,Combined Equal Weight,Consumer,0.08333333333333333
+2022-10-03,Combined Equal Weight,Energy,0.08333333333333333
+2022-10-03,Combined Equal Weight,Financials,0.08333333333333333
+2022-10-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-10-03,Combined Equal Weight,Industrials,0.08333333333333333
+2022-10-03,Combined Equal Weight,Materials,0.08333333333333333
+2022-10-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-10-03,Combined Equal Weight,Tech,0.08333333333333333
+2022-10-03,Combined Equal Weight,Utilities,0.08333333333333333
+2022-10-03,Combined Maximum Sharpe,Comm,0.11999999999999998
+2022-10-03,Combined Maximum Sharpe,Consumer,5.1400800175310117e-17
+2022-10-03,Combined Maximum Sharpe,Energy,0.08507552811940022
+2022-10-03,Combined Maximum Sharpe,Financials,2.312550950629582e-18
+2022-10-03,Combined Maximum Sharpe,Healthcare,0.12000000000000001
+2022-10-03,Combined Maximum Sharpe,Industrials,0.11251425522879495
+2022-10-03,Combined Maximum Sharpe,Materials,0.12000000000000002
+2022-10-03,Combined Maximum Sharpe,RealEstate,0.12000000000000006
+2022-10-03,Combined Maximum Sharpe,Tech,0.06111642862085613
+2022-10-03,Combined Maximum Sharpe,Utilities,4.626663799036633e-17
+2022-10-03,Combined Minimum Variance,Comm,0.18072833657805917
+2022-10-03,Combined Minimum Variance,Consumer,0.13214440378274778
+2022-10-03,Combined Minimum Variance,Energy,0.01242685569573867
+2022-10-03,Combined Minimum Variance,Financials,0.011517282903391138
+2022-10-03,Combined Minimum Variance,Healthcare,0.22406604939729785
+2022-10-03,Combined Minimum Variance,Industrials,0.08285954476031347
+2022-10-03,Combined Minimum Variance,Materials,0.08407501290881353
+2022-10-03,Combined Minimum Variance,RealEstate,0.10807149326235721
+2022-10-03,Combined Minimum Variance,Tech,0.018104507783548704
+2022-10-03,Combined Minimum Variance,Utilities,0.14600569735889174
+2022-10-03,Combined NewsLens Breadth-Sentiment,Comm,0.10135928275173554
+2022-10-03,Combined NewsLens Breadth-Sentiment,Consumer,0.09974787762933324
+2022-10-03,Combined NewsLens Breadth-Sentiment,Energy,0.0790284741881102
+2022-10-03,Combined NewsLens Breadth-Sentiment,Financials,0.07390500591324704
+2022-10-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.14608063522189418
+2022-10-03,Combined NewsLens Breadth-Sentiment,Industrials,0.07577001735655473
+2022-10-03,Combined NewsLens Breadth-Sentiment,Materials,0.0750458788138516
+2022-10-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.09115891287970661
+2022-10-03,Combined NewsLens Breadth-Sentiment,Tech,0.07127079092767387
+2022-10-03,Combined NewsLens Breadth-Sentiment,Utilities,0.116391427449406
+2022-10-03,Combined NewsLens Risk Parity,Comm,0.10446488285779901
+2022-10-03,Combined NewsLens Risk Parity,Consumer,0.10648010330143609
+2022-10-03,Combined NewsLens Risk Parity,Energy,0.0634401205993281
+2022-10-03,Combined NewsLens Risk Parity,Financials,0.0835943385235513
+2022-10-03,Combined NewsLens Risk Parity,Healthcare,0.11996327289719955
+2022-10-03,Combined NewsLens Risk Parity,Industrials,0.08670454663275914
+2022-10-03,Combined NewsLens Risk Parity,Materials,0.08391226190473117
+2022-10-03,Combined NewsLens Risk Parity,RealEstate,0.10079476324503964
+2022-10-03,Combined NewsLens Risk Parity,Tech,0.07087154692796965
+2022-10-03,Combined NewsLens Risk Parity,Utilities,0.11022432192358467
+2022-11-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-11-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-11-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-11-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-11-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-11-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-11-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-11-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-11-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-11-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-11-01,Combined Maximum Sharpe,Comm,0.11999999999999991
+2022-11-01,Combined Maximum Sharpe,Consumer,9.524364037630298e-17
+2022-11-01,Combined Maximum Sharpe,Energy,0.09528884954709163
+2022-11-01,Combined Maximum Sharpe,Financials,9.98977612103699e-17
+2022-11-01,Combined Maximum Sharpe,Healthcare,0.23710666018636997
+2022-11-01,Combined Maximum Sharpe,Industrials,0.05883007020812115
+2022-11-01,Combined Maximum Sharpe,Materials,0.11999999999999994
+2022-11-01,Combined Maximum Sharpe,RealEstate,0.11999999999999997
+2022-11-01,Combined Maximum Sharpe,Tech,0.04362333108203469
+2022-11-01,Combined Maximum Sharpe,Utilities,1.6676572393406556e-16
+2022-11-01,Combined Minimum Variance,Comm,0.18254631999579227
+2022-11-01,Combined Minimum Variance,Consumer,0.1333770975893132
+2022-11-01,Combined Minimum Variance,Energy,0.012848861829925598
+2022-11-01,Combined Minimum Variance,Financials,0.011591777134172565
+2022-11-01,Combined Minimum Variance,Healthcare,0.22653782288007326
+2022-11-01,Combined Minimum Variance,Industrials,0.08228222589013494
+2022-11-01,Combined Minimum Variance,Materials,0.08279899485326658
+2022-11-01,Combined Minimum Variance,RealEstate,0.10757132698863256
+2022-11-01,Combined Minimum Variance,Tech,0.015622541414070126
+2022-11-01,Combined Minimum Variance,Utilities,0.14389728719606817
+2022-11-01,Combined NewsLens Breadth-Sentiment,Comm,0.1137857776317438
+2022-11-01,Combined NewsLens Breadth-Sentiment,Consumer,0.09652790776185619
+2022-11-01,Combined NewsLens Breadth-Sentiment,Energy,0.07764577613486046
+2022-11-01,Combined NewsLens Breadth-Sentiment,Financials,0.08121930417905397
+2022-11-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.14322985855806128
+2022-11-01,Combined NewsLens Breadth-Sentiment,Industrials,0.09270137468603873
+2022-11-01,Combined NewsLens Breadth-Sentiment,Materials,0.07643239260643102
+2022-11-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08175866046192255
+2022-11-01,Combined NewsLens Breadth-Sentiment,Tech,0.06050138698485644
+2022-11-01,Combined NewsLens Breadth-Sentiment,Utilities,0.10757741743890015
+2022-11-01,Combined NewsLens Risk Parity,Comm,0.10434528173136189
+2022-11-01,Combined NewsLens Risk Parity,Consumer,0.10681372636452167
+2022-11-01,Combined NewsLens Risk Parity,Energy,0.06376338998743901
+2022-11-01,Combined NewsLens Risk Parity,Financials,0.08394902371649599
+2022-11-01,Combined NewsLens Risk Parity,Healthcare,0.11902483865350034
+2022-11-01,Combined NewsLens Risk Parity,Industrials,0.08663233173039388
+2022-11-01,Combined NewsLens Risk Parity,Materials,0.08401098210951703
+2022-11-01,Combined NewsLens Risk Parity,RealEstate,0.10053922819015222
+2022-11-01,Combined NewsLens Risk Parity,Tech,0.07077903134022719
+2022-11-01,Combined NewsLens Risk Parity,Utilities,0.10970283913925027
+2022-12-01,Combined Equal Weight,Comm,0.08333333333333333
+2022-12-01,Combined Equal Weight,Consumer,0.08333333333333333
+2022-12-01,Combined Equal Weight,Energy,0.08333333333333333
+2022-12-01,Combined Equal Weight,Financials,0.08333333333333333
+2022-12-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2022-12-01,Combined Equal Weight,Industrials,0.08333333333333333
+2022-12-01,Combined Equal Weight,Materials,0.08333333333333333
+2022-12-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2022-12-01,Combined Equal Weight,Tech,0.08333333333333333
+2022-12-01,Combined Equal Weight,Utilities,0.08333333333333333
+2022-12-01,Combined Maximum Sharpe,Comm,0.09710292626189752
+2022-12-01,Combined Maximum Sharpe,Consumer,1.9673172920926367e-17
+2022-12-01,Combined Maximum Sharpe,Energy,0.069023222214056
+2022-12-01,Combined Maximum Sharpe,Financials,1.264999330264669e-16
+2022-12-01,Combined Maximum Sharpe,Healthcare,0.24000000000000005
+2022-12-01,Combined Maximum Sharpe,Industrials,0.1034022280841288
+2022-12-01,Combined Maximum Sharpe,Materials,0.12734082211782893
+2022-12-01,Combined Maximum Sharpe,RealEstate,0.1179432797521846
+2022-12-01,Combined Maximum Sharpe,Tech,0.08162802651288191
+2022-12-01,Combined Maximum Sharpe,Utilities,3.2316871625605584e-17
+2022-12-01,Combined Minimum Variance,Comm,0.18528988726587828
+2022-12-01,Combined Minimum Variance,Consumer,0.13132702781659356
+2022-12-01,Combined Minimum Variance,Energy,0.01386851576271956
+2022-12-01,Combined Minimum Variance,Financials,0.01213963520165179
+2022-12-01,Combined Minimum Variance,Healthcare,0.2314346396876956
+2022-12-01,Combined Minimum Variance,Industrials,0.08208273028559065
+2022-12-01,Combined Minimum Variance,Materials,0.08057540096929447
+2022-12-01,Combined Minimum Variance,RealEstate,0.10490107877864903
+2022-12-01,Combined Minimum Variance,Tech,0.011423729579392812
+2022-12-01,Combined Minimum Variance,Utilities,0.14655169187814338
+2022-12-01,Combined NewsLens Breadth-Sentiment,Comm,0.12081140009914967
+2022-12-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10818807673215303
+2022-12-01,Combined NewsLens Breadth-Sentiment,Energy,0.05897991960263433
+2022-12-01,Combined NewsLens Breadth-Sentiment,Financials,0.0858633199162498
+2022-12-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.1039327076917735
+2022-12-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08323756642042045
+2022-12-01,Combined NewsLens Breadth-Sentiment,Materials,0.07746087439160841
+2022-12-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.08651601515691915
+2022-12-01,Combined NewsLens Breadth-Sentiment,Tech,0.08599705370490693
+2022-12-01,Combined NewsLens Breadth-Sentiment,Utilities,0.11912724843049326
+2022-12-01,Combined NewsLens Risk Parity,Comm,0.10454519511458092
+2022-12-01,Combined NewsLens Risk Parity,Consumer,0.10620852293532772
+2022-12-01,Combined NewsLens Risk Parity,Energy,0.06424545029785092
+2022-12-01,Combined NewsLens Risk Parity,Financials,0.0844756352118902
+2022-12-01,Combined NewsLens Risk Parity,Healthcare,0.11968542431235972
+2022-12-01,Combined NewsLens Risk Parity,Industrials,0.08704281066683521
+2022-12-01,Combined NewsLens Risk Parity,Materials,0.08370615954365201
+2022-12-01,Combined NewsLens Risk Parity,RealEstate,0.09978809138877762
+2022-12-01,Combined NewsLens Risk Parity,Tech,0.07015386348145691
+2022-12-01,Combined NewsLens Risk Parity,Utilities,0.10985931045589523
+2023-01-03,Combined Equal Weight,Comm,0.08333333333333333
+2023-01-03,Combined Equal Weight,Consumer,0.08333333333333333
+2023-01-03,Combined Equal Weight,Energy,0.08333333333333333
+2023-01-03,Combined Equal Weight,Financials,0.08333333333333333
+2023-01-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-01-03,Combined Equal Weight,Industrials,0.08333333333333333
+2023-01-03,Combined Equal Weight,Materials,0.08333333333333333
+2023-01-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-01-03,Combined Equal Weight,Tech,0.08333333333333333
+2023-01-03,Combined Equal Weight,Utilities,0.08333333333333333
+2023-01-03,Combined Maximum Sharpe,Comm,0.07938183862696951
+2023-01-03,Combined Maximum Sharpe,Consumer,9.495177513004431e-17
+2023-01-03,Combined Maximum Sharpe,Energy,0.09066164586220021
+2023-01-03,Combined Maximum Sharpe,Financials,2.932178199377189e-17
+2023-01-03,Combined Maximum Sharpe,Healthcare,0.2862430467370848
+2023-01-03,Combined Maximum Sharpe,Industrials,0.07312249178592217
+2023-01-03,Combined Maximum Sharpe,Materials,0.13989760497417256
+2023-01-03,Combined Maximum Sharpe,RealEstate,0.08983995098762562
+2023-01-03,Combined Maximum Sharpe,Tech,0.06667243406503764
+2023-01-03,Combined Maximum Sharpe,Utilities,9.616331957131214e-18
+2023-01-03,Combined Minimum Variance,Comm,0.18605860032754754
+2023-01-03,Combined Minimum Variance,Consumer,0.12998184433558663
+2023-01-03,Combined Minimum Variance,Energy,0.013467494358287731
+2023-01-03,Combined Minimum Variance,Financials,0.011913032449317337
+2023-01-03,Combined Minimum Variance,Healthcare,0.23332528513095369
+2023-01-03,Combined Minimum Variance,Industrials,0.08157002312735699
+2023-01-03,Combined Minimum Variance,Materials,0.08049303112376946
+2023-01-03,Combined Minimum Variance,RealEstate,0.10451337445336142
+2023-01-03,Combined Minimum Variance,Tech,0.010839935960922857
+2023-01-03,Combined Minimum Variance,Utilities,0.1473856759673782
+2023-01-03,Combined NewsLens Breadth-Sentiment,Comm,0.106224590139182
+2023-01-03,Combined NewsLens Breadth-Sentiment,Consumer,0.10386568536442833
+2023-01-03,Combined NewsLens Breadth-Sentiment,Energy,0.05408360901326425
+2023-01-03,Combined NewsLens Breadth-Sentiment,Financials,0.09228243732265665
+2023-01-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.13268222972925406
+2023-01-03,Combined NewsLens Breadth-Sentiment,Industrials,0.09135668014311361
+2023-01-03,Combined NewsLens Breadth-Sentiment,Materials,0.08718099554976547
+2023-01-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.08097532368699187
+2023-01-03,Combined NewsLens Breadth-Sentiment,Tech,0.0625738049567531
+2023-01-03,Combined NewsLens Breadth-Sentiment,Utilities,0.12478008713255567
+2023-01-03,Combined NewsLens Risk Parity,Comm,0.10445319770201861
+2023-01-03,Combined NewsLens Risk Parity,Consumer,0.10590804540596832
+2023-01-03,Combined NewsLens Risk Parity,Energy,0.06431646965423529
+2023-01-03,Combined NewsLens Risk Parity,Financials,0.0846034170288346
+2023-01-03,Combined NewsLens Risk Parity,Healthcare,0.11988317457210937
+2023-01-03,Combined NewsLens Risk Parity,Industrials,0.0869796336258832
+2023-01-03,Combined NewsLens Risk Parity,Materials,0.08367995386926093
+2023-01-03,Combined NewsLens Risk Parity,RealEstate,0.09964008115418874
+2023-01-03,Combined NewsLens Risk Parity,Tech,0.07002365331819599
+2023-01-03,Combined NewsLens Risk Parity,Utilities,0.10999652566053048
+2023-02-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-02-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-02-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-02-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-02-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-02-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-02-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-02-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-02-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-02-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-02-01,Combined Maximum Sharpe,Comm,0.06478407604993647
+2023-02-01,Combined Maximum Sharpe,Consumer,4.490294555992234e-17
+2023-02-01,Combined Maximum Sharpe,Energy,0.07662282826562021
+2023-02-01,Combined Maximum Sharpe,Financials,1.2535601531555527e-16
+2023-02-01,Combined Maximum Sharpe,Healthcare,0.23999999999999966
+2023-02-01,Combined Maximum Sharpe,Industrials,0.054361738527369335
+2023-02-01,Combined Maximum Sharpe,Materials,0.16712437490587273
+2023-02-01,Combined Maximum Sharpe,RealEstate,0.11308705598195451
+2023-02-01,Combined Maximum Sharpe,Tech,0.11333828553449657
+2023-02-01,Combined Maximum Sharpe,Utilities,8.978705975903377e-17
+2023-02-01,Combined Minimum Variance,Comm,0.1896827276472088
+2023-02-01,Combined Minimum Variance,Consumer,0.12989496090796707
+2023-02-01,Combined Minimum Variance,Energy,0.013065860970142909
+2023-02-01,Combined Minimum Variance,Financials,0.01051601028202686
+2023-02-01,Combined Minimum Variance,Healthcare,0.23976340444073568
+2023-02-01,Combined Minimum Variance,Industrials,0.0808829420504926
+2023-02-01,Combined Minimum Variance,Materials,0.07945832968299643
+2023-02-01,Combined Minimum Variance,RealEstate,0.10083059687691043
+2023-02-01,Combined Minimum Variance,Tech,0.007701486242124343
+2023-02-01,Combined Minimum Variance,Utilities,0.14802579704282473
+2023-02-01,Combined NewsLens Breadth-Sentiment,Comm,0.1026229083912508
+2023-02-01,Combined NewsLens Breadth-Sentiment,Consumer,0.0877283287546689
+2023-02-01,Combined NewsLens Breadth-Sentiment,Energy,0.07355600821627939
+2023-02-01,Combined NewsLens Breadth-Sentiment,Financials,0.09395995391976315
+2023-02-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.13310914744609573
+2023-02-01,Combined NewsLens Breadth-Sentiment,Industrials,0.09515478916492708
+2023-02-01,Combined NewsLens Breadth-Sentiment,Materials,0.08018683562917936
+2023-02-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09996816183185335
+2023-02-01,Combined NewsLens Breadth-Sentiment,Tech,0.0691003324021618
+2023-02-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1000613635342999
+2023-02-01,Combined NewsLens Risk Parity,Comm,0.10445593138958936
+2023-02-01,Combined NewsLens Risk Parity,Consumer,0.10612487609409363
+2023-02-01,Combined NewsLens Risk Parity,Energy,0.06451055610807177
+2023-02-01,Combined NewsLens Risk Parity,Financials,0.08474094439232878
+2023-02-01,Combined NewsLens Risk Parity,Healthcare,0.12001975868795016
+2023-02-01,Combined NewsLens Risk Parity,Industrials,0.08669687321280951
+2023-02-01,Combined NewsLens Risk Parity,Materials,0.08321764814074155
+2023-02-01,Combined NewsLens Risk Parity,RealEstate,0.09951341789293047
+2023-02-01,Combined NewsLens Risk Parity,Tech,0.06982538760316824
+2023-02-01,Combined NewsLens Risk Parity,Utilities,0.11012716457523755
+2023-03-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-03-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-03-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-03-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-03-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-03-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-03-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-03-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-03-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-03-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-03-01,Combined Maximum Sharpe,Comm,0.05457227118841401
+2023-03-01,Combined Maximum Sharpe,Consumer,2.4772905505707043e-17
+2023-03-01,Combined Maximum Sharpe,Energy,0.08447719074584156
+2023-03-01,Combined Maximum Sharpe,Financials,0.0
+2023-03-01,Combined Maximum Sharpe,Healthcare,0.24
+2023-03-01,Combined Maximum Sharpe,Industrials,0.07920903364745928
+2023-03-01,Combined Maximum Sharpe,Materials,0.11999999999999993
+2023-03-01,Combined Maximum Sharpe,RealEstate,0.11999999999999988
+2023-03-01,Combined Maximum Sharpe,Tech,0.11999999999999991
+2023-03-01,Combined Maximum Sharpe,Utilities,4.3605401393693513e-17
+2023-03-01,Combined Minimum Variance,Comm,0.18775999660543405
+2023-03-01,Combined Minimum Variance,Consumer,0.12980555628508053
+2023-03-01,Combined Minimum Variance,Energy,0.014118339388143306
+2023-03-01,Combined Minimum Variance,Financials,0.012016024957391649
+2023-03-01,Combined Minimum Variance,Healthcare,0.23789151586794027
+2023-03-01,Combined Minimum Variance,Industrials,0.08078124230383005
+2023-03-01,Combined Minimum Variance,Materials,0.07883432274582812
+2023-03-01,Combined Minimum Variance,RealEstate,0.10244705624922212
+2023-03-01,Combined Minimum Variance,Tech,0.007919378081580141
+2023-03-01,Combined Minimum Variance,Utilities,0.14796013877596276
+2023-03-01,Combined NewsLens Breadth-Sentiment,Comm,0.09417021003928648
+2023-03-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10761177889540754
+2023-03-01,Combined NewsLens Breadth-Sentiment,Energy,0.06063613464516797
+2023-03-01,Combined NewsLens Breadth-Sentiment,Financials,0.07967471492978655
+2023-03-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11814994075039267
+2023-03-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08109387960289738
+2023-03-01,Combined NewsLens Breadth-Sentiment,Materials,0.0778356483106581
+2023-03-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.12470335239993732
+2023-03-01,Combined NewsLens Breadth-Sentiment,Tech,0.0601905596946584
+2023-03-01,Combined NewsLens Breadth-Sentiment,Utilities,0.12493431694088414
+2023-03-01,Combined NewsLens Risk Parity,Comm,0.1040381720199436
+2023-03-01,Combined NewsLens Risk Parity,Consumer,0.10627429117776889
+2023-03-01,Combined NewsLens Risk Parity,Energy,0.0645741468199952
+2023-03-01,Combined NewsLens Risk Parity,Financials,0.08512177949142802
+2023-03-01,Combined NewsLens Risk Parity,Healthcare,0.11984675193306704
+2023-03-01,Combined NewsLens Risk Parity,Industrials,0.08681079345646288
+2023-03-01,Combined NewsLens Risk Parity,Materials,0.08324550502829556
+2023-03-01,Combined NewsLens Risk Parity,RealEstate,0.09964495834481951
+2023-03-01,Combined NewsLens Risk Parity,Tech,0.06942586713181507
+2023-03-01,Combined NewsLens Risk Parity,Utilities,0.11010205274226263
+2023-04-03,Combined Equal Weight,Comm,0.08333333333333333
+2023-04-03,Combined Equal Weight,Consumer,0.08333333333333333
+2023-04-03,Combined Equal Weight,Energy,0.08333333333333333
+2023-04-03,Combined Equal Weight,Financials,0.08333333333333333
+2023-04-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-04-03,Combined Equal Weight,Industrials,0.08333333333333333
+2023-04-03,Combined Equal Weight,Materials,0.08333333333333333
+2023-04-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-04-03,Combined Equal Weight,Tech,0.08333333333333333
+2023-04-03,Combined Equal Weight,Utilities,0.08333333333333333
+2023-04-03,Combined Maximum Sharpe,Comm,0.046457443184976896
+2023-04-03,Combined Maximum Sharpe,Consumer,5.439436886514995e-17
+2023-04-03,Combined Maximum Sharpe,Energy,0.05480907857283206
+2023-04-03,Combined Maximum Sharpe,Financials,1.725665076685699e-17
+2023-04-03,Combined Maximum Sharpe,Healthcare,0.24000000000000002
+2023-04-03,Combined Maximum Sharpe,Industrials,0.09872612083095299
+2023-04-03,Combined Maximum Sharpe,Materials,0.15007354082318894
+2023-04-03,Combined Maximum Sharpe,RealEstate,0.11611746897177794
+2023-04-03,Combined Maximum Sharpe,Tech,0.11999999999999994
+2023-04-03,Combined Maximum Sharpe,Utilities,6.470833399507971e-17
+2023-04-03,Combined Minimum Variance,Comm,0.18199301515662805
+2023-04-03,Combined Minimum Variance,Consumer,0.12984511815110258
+2023-04-03,Combined Minimum Variance,Energy,0.017226128802677862
+2023-04-03,Combined Minimum Variance,Financials,0.015852000079052075
+2023-04-03,Combined Minimum Variance,Healthcare,0.2281216279059755
+2023-04-03,Combined Minimum Variance,Industrials,0.07974336264984434
+2023-04-03,Combined Minimum Variance,Materials,0.07873327948877783
+2023-04-03,Combined Minimum Variance,RealEstate,0.10517191318817153
+2023-04-03,Combined Minimum Variance,Tech,0.011904447463785018
+2023-04-03,Combined Minimum Variance,Utilities,0.14917004908952355
+2023-04-03,Combined NewsLens Breadth-Sentiment,Comm,0.10342688179669575
+2023-04-03,Combined NewsLens Breadth-Sentiment,Consumer,0.09371248245863793
+2023-04-03,Combined NewsLens Breadth-Sentiment,Energy,0.057919674934751565
+2023-04-03,Combined NewsLens Breadth-Sentiment,Financials,0.10052379729858665
+2023-04-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.09947454581694058
+2023-04-03,Combined NewsLens Breadth-Sentiment,Industrials,0.08756771312165564
+2023-04-03,Combined NewsLens Breadth-Sentiment,Materials,0.08857087269127048
+2023-04-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.09019226120853235
+2023-04-03,Combined NewsLens Breadth-Sentiment,Tech,0.07583653118892503
+2023-04-03,Combined NewsLens Breadth-Sentiment,Utilities,0.13324366060084103
+2023-04-03,Combined NewsLens Risk Parity,Comm,0.10437734780246492
+2023-04-03,Combined NewsLens Risk Parity,Consumer,0.1067183902922754
+2023-04-03,Combined NewsLens Risk Parity,Energy,0.06473417833079853
+2023-04-03,Combined NewsLens Risk Parity,Financials,0.08443524272392616
+2023-04-03,Combined NewsLens Risk Parity,Healthcare,0.11987892702398124
+2023-04-03,Combined NewsLens Risk Parity,Industrials,0.08695067880625955
+2023-04-03,Combined NewsLens Risk Parity,Materials,0.08322389347359405
+2023-04-03,Combined NewsLens Risk Parity,RealEstate,0.09929398740732345
+2023-04-03,Combined NewsLens Risk Parity,Tech,0.0693896144622301
+2023-04-03,Combined NewsLens Risk Parity,Utilities,0.11003149199690421
+2023-05-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-05-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-05-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-05-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-05-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-05-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-05-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-05-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-05-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-05-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-05-01,Combined Maximum Sharpe,Comm,0.042464632389556445
+2023-05-01,Combined Maximum Sharpe,Consumer,1.0338780722731476e-17
+2023-05-01,Combined Maximum Sharpe,Energy,0.09395091856257189
+2023-05-01,Combined Maximum Sharpe,Financials,1.5653171591257316e-20
+2023-05-01,Combined Maximum Sharpe,Healthcare,0.3092749888730875
+2023-05-01,Combined Maximum Sharpe,Industrials,0.038429032670098194
+2023-05-01,Combined Maximum Sharpe,Materials,0.12619186474887284
+2023-05-01,Combined Maximum Sharpe,RealEstate,0.09298516239944452
+2023-05-01,Combined Maximum Sharpe,Tech,0.12
+2023-05-01,Combined Maximum Sharpe,Utilities,8.045112684778037e-17
+2023-05-01,Combined Minimum Variance,Comm,0.18092610806442358
+2023-05-01,Combined Minimum Variance,Consumer,0.13036806818633428
+2023-05-01,Combined Minimum Variance,Energy,0.01738616050310647
+2023-05-01,Combined Minimum Variance,Financials,0.01637675184217291
+2023-05-01,Combined Minimum Variance,Healthcare,0.22828204167236915
+2023-05-01,Combined Minimum Variance,Industrials,0.07918793877541673
+2023-05-01,Combined Minimum Variance,Materials,0.0784462888435879
+2023-05-01,Combined Minimum Variance,RealEstate,0.10554707754381908
+2023-05-01,Combined Minimum Variance,Tech,0.012413760200111918
+2023-05-01,Combined Minimum Variance,Utilities,0.149369175150358
+2023-05-01,Combined NewsLens Breadth-Sentiment,Comm,0.08459744519698853
+2023-05-01,Combined NewsLens Breadth-Sentiment,Consumer,0.10336171715845459
+2023-05-01,Combined NewsLens Breadth-Sentiment,Energy,0.05757136786664718
+2023-05-01,Combined NewsLens Breadth-Sentiment,Financials,0.08932829915493633
+2023-05-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11542761325295887
+2023-05-01,Combined NewsLens Breadth-Sentiment,Industrials,0.10197988555793716
+2023-05-01,Combined NewsLens Breadth-Sentiment,Materials,0.08316276985054136
+2023-05-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10261770982349318
+2023-05-01,Combined NewsLens Breadth-Sentiment,Tech,0.06554001050232945
+2023-05-01,Combined NewsLens Breadth-Sentiment,Utilities,0.12948059859934663
+2023-05-01,Combined NewsLens Risk Parity,Comm,0.10360906739732598
+2023-05-01,Combined NewsLens Risk Parity,Consumer,0.1071015291268079
+2023-05-01,Combined NewsLens Risk Parity,Energy,0.06483017725031254
+2023-05-01,Combined NewsLens Risk Parity,Financials,0.08460419806881622
+2023-05-01,Combined NewsLens Risk Parity,Healthcare,0.11948366537001709
+2023-05-01,Combined NewsLens Risk Parity,Industrials,0.08679091647273332
+2023-05-01,Combined NewsLens Risk Parity,Materials,0.08326293425988607
+2023-05-01,Combined NewsLens Risk Parity,RealEstate,0.09934464800152717
+2023-05-01,Combined NewsLens Risk Parity,Tech,0.0695727281710462
+2023-05-01,Combined NewsLens Risk Parity,Utilities,0.11019565041079575
+2023-06-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-06-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-06-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-06-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-06-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-06-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-06-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-06-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-06-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-06-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-06-01,Combined Maximum Sharpe,Comm,0.050397864806527845
+2023-06-01,Combined Maximum Sharpe,Consumer,0.004146200132855458
+2023-06-01,Combined Maximum Sharpe,Energy,0.05536119762418459
+2023-06-01,Combined Maximum Sharpe,Financials,3.3056429788145355e-17
+2023-06-01,Combined Maximum Sharpe,Healthcare,0.32001632871287305
+2023-06-01,Combined Maximum Sharpe,Industrials,0.019532384901371134
+2023-06-01,Combined Maximum Sharpe,Materials,0.11999999999999991
+2023-06-01,Combined Maximum Sharpe,RealEstate,0.11042659449800805
+2023-06-01,Combined Maximum Sharpe,Tech,0.13249103297951828
+2023-06-01,Combined Maximum Sharpe,Utilities,2.8981071388217024e-17
+2023-06-01,Combined Minimum Variance,Comm,0.1781813429795252
+2023-06-01,Combined Minimum Variance,Consumer,0.12972994757667167
+2023-06-01,Combined Minimum Variance,Energy,0.01848472839710627
+2023-06-01,Combined Minimum Variance,Financials,0.018337758367495124
+2023-06-01,Combined Minimum Variance,Healthcare,0.22406336237040234
+2023-06-01,Combined Minimum Variance,Industrials,0.07948664256550639
+2023-06-01,Combined Minimum Variance,Materials,0.07828322611799629
+2023-06-01,Combined Minimum Variance,RealEstate,0.10767334147787676
+2023-06-01,Combined Minimum Variance,Tech,0.01526110323356667
+2023-06-01,Combined Minimum Variance,Utilities,0.1501960286050917
+2023-06-01,Combined NewsLens Breadth-Sentiment,Comm,0.08768107966644603
+2023-06-01,Combined NewsLens Breadth-Sentiment,Consumer,0.1034918045743906
+2023-06-01,Combined NewsLens Breadth-Sentiment,Energy,0.0730598630104094
+2023-06-01,Combined NewsLens Breadth-Sentiment,Financials,0.09083514875030575
+2023-06-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11999889616352458
+2023-06-01,Combined NewsLens Breadth-Sentiment,Industrials,0.0838089697719078
+2023-06-01,Combined NewsLens Breadth-Sentiment,Materials,0.10500373888778182
+2023-06-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.09545465295251514
+2023-06-01,Combined NewsLens Breadth-Sentiment,Tech,0.056657575869707676
+2023-06-01,Combined NewsLens Breadth-Sentiment,Utilities,0.11147609862056035
+2023-06-01,Combined NewsLens Risk Parity,Comm,0.10351677277248021
+2023-06-01,Combined NewsLens Risk Parity,Consumer,0.1070423256161888
+2023-06-01,Combined NewsLens Risk Parity,Energy,0.06494678499066128
+2023-06-01,Combined NewsLens Risk Parity,Financials,0.08450339350354688
+2023-06-01,Combined NewsLens Risk Parity,Healthcare,0.11972817781626674
+2023-06-01,Combined NewsLens Risk Parity,Industrials,0.08688585599446297
+2023-06-01,Combined NewsLens Risk Parity,Materials,0.08330312211832754
+2023-06-01,Combined NewsLens Risk Parity,RealEstate,0.09937520537711836
+2023-06-01,Combined NewsLens Risk Parity,Tech,0.06874408176555126
+2023-06-01,Combined NewsLens Risk Parity,Utilities,0.11040042421998952
+2023-07-03,Combined Equal Weight,Comm,0.08333333333333333
+2023-07-03,Combined Equal Weight,Consumer,0.08333333333333333
+2023-07-03,Combined Equal Weight,Energy,0.08333333333333333
+2023-07-03,Combined Equal Weight,Financials,0.08333333333333333
+2023-07-03,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-07-03,Combined Equal Weight,Industrials,0.08333333333333333
+2023-07-03,Combined Equal Weight,Materials,0.08333333333333333
+2023-07-03,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-07-03,Combined Equal Weight,Tech,0.08333333333333333
+2023-07-03,Combined Equal Weight,Utilities,0.08333333333333333
+2023-07-03,Combined Maximum Sharpe,Comm,0.028866443610793203
+2023-07-03,Combined Maximum Sharpe,Consumer,0.046288980897395506
+2023-07-03,Combined Maximum Sharpe,Energy,0.053446597538796055
+2023-07-03,Combined Maximum Sharpe,Financials,4.5764689742798e-17
+2023-07-03,Combined Maximum Sharpe,Healthcare,0.31123091168454037
+2023-07-03,Combined Maximum Sharpe,Industrials,0.0397260860119159
+2023-07-03,Combined Maximum Sharpe,Materials,0.11999999999999995
+2023-07-03,Combined Maximum Sharpe,RealEstate,0.10229447363599421
+2023-07-03,Combined Maximum Sharpe,Tech,0.11999999999999994
+2023-07-03,Combined Maximum Sharpe,Utilities,2.3381551879102357e-16
+2023-07-03,Combined Minimum Variance,Comm,0.17790353400008838
+2023-07-03,Combined Minimum Variance,Consumer,0.12972279669865414
+2023-07-03,Combined Minimum Variance,Energy,0.019150289032788422
+2023-07-03,Combined Minimum Variance,Financials,0.01948498688095286
+2023-07-03,Combined Minimum Variance,Healthcare,0.22202689443592813
+2023-07-03,Combined Minimum Variance,Industrials,0.07836844591373476
+2023-07-03,Combined Minimum Variance,Materials,0.07750422432145987
+2023-07-03,Combined Minimum Variance,RealEstate,0.10825968561012292
+2023-07-03,Combined Minimum Variance,Tech,0.01638170963064199
+2023-07-03,Combined Minimum Variance,Utilities,0.14996118049640533
+2023-07-03,Combined NewsLens Breadth-Sentiment,Comm,0.08250093966806034
+2023-07-03,Combined NewsLens Breadth-Sentiment,Consumer,0.11183711512090364
+2023-07-03,Combined NewsLens Breadth-Sentiment,Energy,0.07096825461127607
+2023-07-03,Combined NewsLens Breadth-Sentiment,Financials,0.09484621961052647
+2023-07-03,Combined NewsLens Breadth-Sentiment,Healthcare,0.11967212378546307
+2023-07-03,Combined NewsLens Breadth-Sentiment,Industrials,0.06785758950908377
+2023-07-03,Combined NewsLens Breadth-Sentiment,Materials,0.08282258941499177
+2023-07-03,Combined NewsLens Breadth-Sentiment,RealEstate,0.11560107526050295
+2023-07-03,Combined NewsLens Breadth-Sentiment,Tech,0.06645814711115877
+2023-07-03,Combined NewsLens Breadth-Sentiment,Utilities,0.1212124485165106
+2023-07-03,Combined NewsLens Risk Parity,Comm,0.10352402193678142
+2023-07-03,Combined NewsLens Risk Parity,Consumer,0.10725849755447658
+2023-07-03,Combined NewsLens Risk Parity,Energy,0.06518040366303565
+2023-07-03,Combined NewsLens Risk Parity,Financials,0.0846016818156572
+2023-07-03,Combined NewsLens Risk Parity,Healthcare,0.11974966846048397
+2023-07-03,Combined NewsLens Risk Parity,Industrials,0.08647875002898507
+2023-07-03,Combined NewsLens Risk Parity,Materials,0.08329095067285161
+2023-07-03,Combined NewsLens Risk Parity,RealEstate,0.09952472449816452
+2023-07-03,Combined NewsLens Risk Parity,Tech,0.06854709652466055
+2023-07-03,Combined NewsLens Risk Parity,Utilities,0.1105767521163725
+2023-08-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-08-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-08-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-08-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-08-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-08-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-08-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-08-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-08-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-08-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-08-01,Combined Maximum Sharpe,Comm,0.028854285715386493
+2023-08-01,Combined Maximum Sharpe,Consumer,0.08716037435530277
+2023-08-01,Combined Maximum Sharpe,Energy,0.05792658903847
+2023-08-01,Combined Maximum Sharpe,Financials,8.170664926258322e-17
+2023-08-01,Combined Maximum Sharpe,Healthcare,0.25409978898473334
+2023-08-01,Combined Maximum Sharpe,Industrials,0.07076141354282509
+2023-08-01,Combined Maximum Sharpe,Materials,0.11999999999999997
+2023-08-01,Combined Maximum Sharpe,RealEstate,0.08556098511956443
+2023-08-01,Combined Maximum Sharpe,Tech,0.11999999999999998
+2023-08-01,Combined Maximum Sharpe,Utilities,1.939393168689276e-16
+2023-08-01,Combined Minimum Variance,Comm,0.17784157309722698
+2023-08-01,Combined Minimum Variance,Consumer,0.1297443163310682
+2023-08-01,Combined Minimum Variance,Energy,0.019016764749189667
+2023-08-01,Combined Minimum Variance,Financials,0.01910441375802513
+2023-08-01,Combined Minimum Variance,Healthcare,0.22259066569495248
+2023-08-01,Combined Minimum Variance,Industrials,0.07825955187490627
+2023-08-01,Combined Minimum Variance,Materials,0.07730812542908255
+2023-08-01,Combined Minimum Variance,RealEstate,0.10852755007623867
+2023-08-01,Combined Minimum Variance,Tech,0.01625037607081423
+2023-08-01,Combined Minimum Variance,Utilities,0.14973546187981465
+2023-08-01,Combined NewsLens Breadth-Sentiment,Comm,0.12039713566673041
+2023-08-01,Combined NewsLens Breadth-Sentiment,Consumer,0.09724347263683267
+2023-08-01,Combined NewsLens Breadth-Sentiment,Energy,0.07494399442138103
+2023-08-01,Combined NewsLens Breadth-Sentiment,Financials,0.08639521909579406
+2023-08-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.13332126856792922
+2023-08-01,Combined NewsLens Breadth-Sentiment,Industrials,0.060551146013037
+2023-08-01,Combined NewsLens Breadth-Sentiment,Materials,0.07791402504152645
+2023-08-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.11609488073343963
+2023-08-01,Combined NewsLens Breadth-Sentiment,Tech,0.07780307971503449
+2023-08-01,Combined NewsLens Breadth-Sentiment,Utilities,0.0893347673664398
+2023-08-01,Combined NewsLens Risk Parity,Comm,0.1031692932463968
+2023-08-01,Combined NewsLens Risk Parity,Consumer,0.10758469861063677
+2023-08-01,Combined NewsLens Risk Parity,Energy,0.0653540117563266
+2023-08-01,Combined NewsLens Risk Parity,Financials,0.08474133832783756
+2023-08-01,Combined NewsLens Risk Parity,Healthcare,0.11965394376553821
+2023-08-01,Combined NewsLens Risk Parity,Industrials,0.08647795626296693
+2023-08-01,Combined NewsLens Risk Parity,Materials,0.08345645904491392
+2023-08-01,Combined NewsLens Risk Parity,RealEstate,0.09948265569995152
+2023-08-01,Combined NewsLens Risk Parity,Tech,0.06863043331015925
+2023-08-01,Combined NewsLens Risk Parity,Utilities,0.11075320053454854
+2023-09-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-09-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-09-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-09-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-09-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-09-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-09-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-09-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-09-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-09-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-09-01,Combined Maximum Sharpe,Comm,0.03263894210168343
+2023-09-01,Combined Maximum Sharpe,Consumer,0.11999999999999988
+2023-09-01,Combined Maximum Sharpe,Energy,0.06997876692480745
+2023-09-01,Combined Maximum Sharpe,Financials,2.2039823760829637e-17
+2023-09-01,Combined Maximum Sharpe,Healthcare,0.26525323091333497
+2023-09-01,Combined Maximum Sharpe,Industrials,0.04878715423041277
+2023-09-01,Combined Maximum Sharpe,Materials,0.12
+2023-09-01,Combined Maximum Sharpe,RealEstate,0.07052539041620949
+2023-09-01,Combined Maximum Sharpe,Tech,0.12000000000000005
+2023-09-01,Combined Maximum Sharpe,Utilities,1.7861457986999133e-16
+2023-09-01,Combined Minimum Variance,Comm,0.18187280544692216
+2023-09-01,Combined Minimum Variance,Consumer,0.13091773073885093
+2023-09-01,Combined Minimum Variance,Energy,0.017472531613119374
+2023-09-01,Combined Minimum Variance,Financials,0.016958401816551366
+2023-09-01,Combined Minimum Variance,Healthcare,0.23064390478659835
+2023-09-01,Combined Minimum Variance,Industrials,0.07679767107667165
+2023-09-01,Combined Minimum Variance,Materials,0.07781847324760849
+2023-09-01,Combined Minimum Variance,RealEstate,0.1057695505542732
+2023-09-01,Combined Minimum Variance,Tech,0.011013116540822581
+2023-09-01,Combined Minimum Variance,Utilities,0.15031135934026135
+2023-09-01,Combined NewsLens Breadth-Sentiment,Comm,0.09501014223383178
+2023-09-01,Combined NewsLens Breadth-Sentiment,Consumer,0.12533076023758277
+2023-09-01,Combined NewsLens Breadth-Sentiment,Energy,0.05421004481003918
+2023-09-01,Combined NewsLens Breadth-Sentiment,Financials,0.09316927196592613
+2023-09-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.10338627879335938
+2023-09-01,Combined NewsLens Breadth-Sentiment,Industrials,0.07662551340128196
+2023-09-01,Combined NewsLens Breadth-Sentiment,Materials,0.10141544841198234
+2023-09-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10139133478534175
+2023-09-01,Combined NewsLens Breadth-Sentiment,Tech,0.05138358772324004
+2023-09-01,Combined NewsLens Breadth-Sentiment,Utilities,0.1294530155004582
+2023-09-01,Combined NewsLens Risk Parity,Comm,0.10307978271630563
+2023-09-01,Combined NewsLens Risk Parity,Consumer,0.10769347872843019
+2023-09-01,Combined NewsLens Risk Parity,Energy,0.0655410568627692
+2023-09-01,Combined NewsLens Risk Parity,Financials,0.0849429846074006
+2023-09-01,Combined NewsLens Risk Parity,Healthcare,0.11938819738547643
+2023-09-01,Combined NewsLens Risk Parity,Industrials,0.08631918104910637
+2023-09-01,Combined NewsLens Risk Parity,Materials,0.08361546044411212
+2023-09-01,Combined NewsLens Risk Parity,RealEstate,0.09951674535767335
+2023-09-01,Combined NewsLens Risk Parity,Tech,0.06838743634984529
+2023-09-01,Combined NewsLens Risk Parity,Utilities,0.11079077961032088
+2023-10-02,Combined Equal Weight,Comm,0.08333333333333333
+2023-10-02,Combined Equal Weight,Consumer,0.08333333333333333
+2023-10-02,Combined Equal Weight,Energy,0.08333333333333333
+2023-10-02,Combined Equal Weight,Financials,0.08333333333333333
+2023-10-02,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-10-02,Combined Equal Weight,Industrials,0.08333333333333333
+2023-10-02,Combined Equal Weight,Materials,0.08333333333333333
+2023-10-02,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-10-02,Combined Equal Weight,Tech,0.08333333333333333
+2023-10-02,Combined Equal Weight,Utilities,0.08333333333333333
+2023-10-02,Combined Maximum Sharpe,Comm,0.06276733583302314
+2023-10-02,Combined Maximum Sharpe,Consumer,0.11999999999999997
+2023-10-02,Combined Maximum Sharpe,Energy,0.1129047941771487
+2023-10-02,Combined Maximum Sharpe,Financials,4.3879401884361265e-17
+2023-10-02,Combined Maximum Sharpe,Healthcare,0.22712010192675958
+2023-10-02,Combined Maximum Sharpe,Industrials,0.016906542075723868
+2023-10-02,Combined Maximum Sharpe,Materials,0.11999999999999991
+2023-10-02,Combined Maximum Sharpe,RealEstate,0.048750604185908396
+2023-10-02,Combined Maximum Sharpe,Tech,0.1200000000000001
+2023-10-02,Combined Maximum Sharpe,Utilities,9.06685132325307e-17
+2023-10-02,Combined Minimum Variance,Comm,0.18197001901477128
+2023-10-02,Combined Minimum Variance,Consumer,0.13140844075517497
+2023-10-02,Combined Minimum Variance,Energy,0.018123272021190392
+2023-10-02,Combined Minimum Variance,Financials,0.01708693468944369
+2023-10-02,Combined Minimum Variance,Healthcare,0.2306806045337883
+2023-10-02,Combined Minimum Variance,Industrials,0.0767348586627229
+2023-10-02,Combined Minimum Variance,Materials,0.07779814065162881
+2023-10-02,Combined Minimum Variance,RealEstate,0.10477674223343103
+2023-10-02,Combined Minimum Variance,Tech,0.011047030533271794
+2023-10-02,Combined Minimum Variance,Utilities,0.14993403243422307
+2023-10-02,Combined NewsLens Breadth-Sentiment,Comm,0.0898926602952644
+2023-10-02,Combined NewsLens Breadth-Sentiment,Consumer,0.1258507869939175
+2023-10-02,Combined NewsLens Breadth-Sentiment,Energy,0.0766478599888176
+2023-10-02,Combined NewsLens Breadth-Sentiment,Financials,0.07726115610079969
+2023-10-02,Combined NewsLens Breadth-Sentiment,Healthcare,0.13936315790634635
+2023-10-02,Combined NewsLens Breadth-Sentiment,Industrials,0.08762169694325579
+2023-10-02,Combined NewsLens Breadth-Sentiment,Materials,0.07816781289777863
+2023-10-02,Combined NewsLens Breadth-Sentiment,RealEstate,0.1117622572241428
+2023-10-02,Combined NewsLens Breadth-Sentiment,Tech,0.06982683381228585
+2023-10-02,Combined NewsLens Breadth-Sentiment,Utilities,0.07734039961510095
+2023-10-02,Combined NewsLens Risk Parity,Comm,0.10315293763675384
+2023-10-02,Combined NewsLens Risk Parity,Consumer,0.10778933586324224
+2023-10-02,Combined NewsLens Risk Parity,Energy,0.06564775732338271
+2023-10-02,Combined NewsLens Risk Parity,Financials,0.08501330926425853
+2023-10-02,Combined NewsLens Risk Parity,Healthcare,0.11936248150164729
+2023-10-02,Combined NewsLens Risk Parity,Industrials,0.08631227169555133
+2023-10-02,Combined NewsLens Risk Parity,Materials,0.08363293736357835
+2023-10-02,Combined NewsLens Risk Parity,RealEstate,0.09944021757616281
+2023-10-02,Combined NewsLens Risk Parity,Tech,0.06830309542351146
+2023-10-02,Combined NewsLens Risk Parity,Utilities,0.11040151210062751
+2023-11-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-11-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-11-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-11-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-11-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-11-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-11-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-11-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-11-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-11-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-11-01,Combined Maximum Sharpe,Comm,0.08776979253791743
+2023-11-01,Combined Maximum Sharpe,Consumer,0.11999999999999991
+2023-11-01,Combined Maximum Sharpe,Energy,0.0841777244648102
+2023-11-01,Combined Maximum Sharpe,Financials,7.565008403394586e-18
+2023-11-01,Combined Maximum Sharpe,Healthcare,0.265520663502565
+2023-11-01,Combined Maximum Sharpe,Industrials,5.27252230326769e-17
+2023-11-01,Combined Maximum Sharpe,Materials,0.11999999999999991
+2023-11-01,Combined Maximum Sharpe,RealEstate,2.9916761763017495e-17
+2023-11-01,Combined Maximum Sharpe,Tech,0.11999999999999994
+2023-11-01,Combined Maximum Sharpe,Utilities,3.378216032729406e-17
+2023-11-01,Combined Minimum Variance,Comm,0.17556504501497114
+2023-11-01,Combined Minimum Variance,Consumer,0.13069867631584803
+2023-11-01,Combined Minimum Variance,Energy,0.022465209278566656
+2023-11-01,Combined Minimum Variance,Financials,0.020508838153403854
+2023-11-01,Combined Minimum Variance,Healthcare,0.2207026841519497
+2023-11-01,Combined Minimum Variance,Industrials,0.07707737075322256
+2023-11-01,Combined Minimum Variance,Materials,0.0775589465109049
+2023-11-01,Combined Minimum Variance,RealEstate,0.10790082135219652
+2023-11-01,Combined Minimum Variance,Tech,0.018045015220423778
+2023-11-01,Combined Minimum Variance,Utilities,0.14812069753412765
+2023-11-01,Combined NewsLens Breadth-Sentiment,Comm,0.12829364427167256
+2023-11-01,Combined NewsLens Breadth-Sentiment,Consumer,0.12638399725757585
+2023-11-01,Combined NewsLens Breadth-Sentiment,Energy,0.06233425154970981
+2023-11-01,Combined NewsLens Breadth-Sentiment,Financials,0.0808156005614329
+2023-11-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.10497067062597532
+2023-11-01,Combined NewsLens Breadth-Sentiment,Industrials,0.08079714178385566
+2023-11-01,Combined NewsLens Breadth-Sentiment,Materials,0.08040045024718631
+2023-11-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10275959672652894
+2023-11-01,Combined NewsLens Breadth-Sentiment,Tech,0.06655132457065123
+2023-11-01,Combined NewsLens Breadth-Sentiment,Utilities,0.0955602471377884
+2023-11-01,Combined NewsLens Risk Parity,Comm,0.10295084014473507
+2023-11-01,Combined NewsLens Risk Parity,Consumer,0.10795822584015304
+2023-11-01,Combined NewsLens Risk Parity,Energy,0.06580168367042871
+2023-11-01,Combined NewsLens Risk Parity,Financials,0.08514165338325225
+2023-11-01,Combined NewsLens Risk Parity,Healthcare,0.11936490806781874
+2023-11-01,Combined NewsLens Risk Parity,Industrials,0.0862033102524882
+2023-11-01,Combined NewsLens Risk Parity,Materials,0.08382502556103047
+2023-11-01,Combined NewsLens Risk Parity,RealEstate,0.09912526269704224
+2023-11-01,Combined NewsLens Risk Parity,Tech,0.06839078791203093
+2023-11-01,Combined NewsLens Risk Parity,Utilities,0.10988626957751076
+2023-12-01,Combined Equal Weight,Comm,0.08333333333333333
+2023-12-01,Combined Equal Weight,Consumer,0.08333333333333333
+2023-12-01,Combined Equal Weight,Energy,0.08333333333333333
+2023-12-01,Combined Equal Weight,Financials,0.08333333333333333
+2023-12-01,Combined Equal Weight,Healthcare,0.08333333333333333
+2023-12-01,Combined Equal Weight,Industrials,0.08333333333333333
+2023-12-01,Combined Equal Weight,Materials,0.08333333333333333
+2023-12-01,Combined Equal Weight,RealEstate,0.08333333333333333
+2023-12-01,Combined Equal Weight,Tech,0.08333333333333333
+2023-12-01,Combined Equal Weight,Utilities,0.08333333333333333
+2023-12-01,Combined Maximum Sharpe,Comm,0.11129838553713847
+2023-12-01,Combined Maximum Sharpe,Consumer,0.088034910606011
+2023-12-01,Combined Maximum Sharpe,Energy,0.06623556837217885
+2023-12-01,Combined Maximum Sharpe,Financials,1.1175995604210616e-17
+2023-12-01,Combined Maximum Sharpe,Healthcare,0.25572815044489866
+2023-12-01,Combined Maximum Sharpe,Industrials,2.173853874658594e-17
+2023-12-01,Combined Maximum Sharpe,Materials,0.12000000000000002
+2023-12-01,Combined Maximum Sharpe,RealEstate,0.03922912189333756
+2023-12-01,Combined Maximum Sharpe,Tech,0.12
+2023-12-01,Combined Maximum Sharpe,Utilities,9.089503275225036e-17
+2023-12-01,Combined Minimum Variance,Comm,0.17493349892411325
+2023-12-01,Combined Minimum Variance,Consumer,0.13106640541804926
+2023-12-01,Combined Minimum Variance,Energy,0.02403110211872994
+2023-12-01,Combined Minimum Variance,Financials,0.021075026336925016
+2023-12-01,Combined Minimum Variance,Healthcare,0.21939393583488512
+2023-12-01,Combined Minimum Variance,Industrials,0.07784186574366395
+2023-12-01,Combined Minimum Variance,Materials,0.0777419153890645
+2023-12-01,Combined Minimum Variance,RealEstate,0.10689270759418722
+2023-12-01,Combined Minimum Variance,Tech,0.019148078113005357
+2023-12-01,Combined Minimum Variance,Utilities,0.1478362421676252
+2023-12-01,Combined NewsLens Breadth-Sentiment,Comm,0.09195065579961857
+2023-12-01,Combined NewsLens Breadth-Sentiment,Consumer,0.09627043744787009
+2023-12-01,Combined NewsLens Breadth-Sentiment,Energy,0.06720972225596789
+2023-12-01,Combined NewsLens Breadth-Sentiment,Financials,0.09660842521209298
+2023-12-01,Combined NewsLens Breadth-Sentiment,Healthcare,0.11843242105140142
+2023-12-01,Combined NewsLens Breadth-Sentiment,Industrials,0.07420016330901759
+2023-12-01,Combined NewsLens Breadth-Sentiment,Materials,0.08775433066676083
+2023-12-01,Combined NewsLens Breadth-Sentiment,RealEstate,0.10409007362576236
+2023-12-01,Combined NewsLens Breadth-Sentiment,Tech,0.07667499837233366
+2023-12-01,Combined NewsLens Breadth-Sentiment,Utilities,0.10776864416931331
+2023-12-01,Combined NewsLens Risk Parity,Comm,0.10324862040918359
+2023-12-01,Combined NewsLens Risk Parity,Consumer,0.10756766126429841
+2023-12-01,Combined NewsLens Risk Parity,Energy,0.06603261128820374
+2023-12-01,Combined NewsLens Risk Parity,Financials,0.08521224384702503
+2023-12-01,Combined NewsLens Risk Parity,Healthcare,0.11947068698570802
+2023-12-01,Combined NewsLens Risk Parity,Industrials,0.08638506460055
+2023-12-01,Combined NewsLens Risk Parity,Materials,0.0837405076557814
+2023-12-01,Combined NewsLens Risk Parity,RealEstate,0.09873791030511653
+2023-12-01,Combined NewsLens Risk Parity,Tech,0.06841865851767917
+2023-12-01,Combined NewsLens Risk Parity,Utilities,0.10965572111757307

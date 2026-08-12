@@ -1,0 +1,6 @@
+fund,annualised_return,annualised_volatility,sharpe,max_drawdown,n_days,initial_window_days,first_live_date,rebalance_frequency,risk_free_rate
+Combined NewsLens Breadth-Sentiment,12.43%,16.66%,0.75,-21.24%,753,252,2021-01-04,"Monthly, first observed equity trading day",0.0
+Combined NewsLens Risk Parity,12.50%,16.75%,0.75,-22.18%,753,252,2021-01-04,"Monthly, first observed equity trading day",0.0
+Combined Equal Weight,14.98%,21.25%,0.70,-28.75%,753,252,2021-01-04,"Monthly, first observed equity trading day",0.0
+Combined Minimum Variance,4.62%,13.45%,0.34,-18.10%,753,252,2021-01-04,"Monthly, first observed equity trading day",0.0
+Combined Maximum Sharpe,8.73%,31.53%,0.28,-47.30%,753,252,2021-01-04,"Monthly, first observed equity trading day",0.0

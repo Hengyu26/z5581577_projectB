@@ -1,0 +1,361 @@
+rebalance_date,fund,asset_class,weight
+2021-01-04,Combined Equal Weight,Crypto,0.16666666666666666
+2021-01-04,Combined Equal Weight,Equity,0.8333333333333334
+2021-01-04,Combined Maximum Sharpe,Crypto,0.38618798528876785
+2021-01-04,Combined Maximum Sharpe,Equity,0.6138120147112323
+2021-01-04,Combined Minimum Variance,Crypto,0.011837092917253017
+2021-01-04,Combined Minimum Variance,Equity,0.9881629070827471
+2021-01-04,Combined NewsLens Breadth-Sentiment,Crypto,0.09405430590409898
+2021-01-04,Combined NewsLens Breadth-Sentiment,Equity,0.905945694095901
+2021-01-04,Combined NewsLens Risk Parity,Crypto,0.09557240740047425
+2021-01-04,Combined NewsLens Risk Parity,Equity,0.9044275925995258
+2021-02-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-02-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-02-01,Combined Maximum Sharpe,Crypto,0.40567234489128445
+2021-02-01,Combined Maximum Sharpe,Equity,0.5943276551087157
+2021-02-01,Combined Minimum Variance,Crypto,0.003549512890309838
+2021-02-01,Combined Minimum Variance,Equity,0.9964504871096902
+2021-02-01,Combined NewsLens Breadth-Sentiment,Crypto,0.09075905236093908
+2021-02-01,Combined NewsLens Breadth-Sentiment,Equity,0.909240947639061
+2021-02-01,Combined NewsLens Risk Parity,Crypto,0.09026413150317016
+2021-02-01,Combined NewsLens Risk Parity,Equity,0.9097358684968299
+2021-03-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-03-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-03-01,Combined Maximum Sharpe,Crypto,0.4907482066053906
+2021-03-01,Combined Maximum Sharpe,Equity,0.5092517933946094
+2021-03-01,Combined Minimum Variance,Crypto,0.0034655953604459814
+2021-03-01,Combined Minimum Variance,Equity,0.996534404639554
+2021-03-01,Combined NewsLens Breadth-Sentiment,Crypto,0.08583729572114426
+2021-03-01,Combined NewsLens Breadth-Sentiment,Equity,0.9141627042788556
+2021-03-01,Combined NewsLens Risk Parity,Crypto,0.0863721972606126
+2021-03-01,Combined NewsLens Risk Parity,Equity,0.9136278027393875
+2021-04-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-04-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-04-01,Combined Maximum Sharpe,Crypto,0.5190826699456942
+2021-04-01,Combined Maximum Sharpe,Equity,0.48091733005430587
+2021-04-01,Combined Minimum Variance,Crypto,0.002896141441405305
+2021-04-01,Combined Minimum Variance,Equity,0.9971038585585946
+2021-04-01,Combined NewsLens Breadth-Sentiment,Crypto,0.0890883568321835
+2021-04-01,Combined NewsLens Breadth-Sentiment,Equity,0.9109116431678167
+2021-04-01,Combined NewsLens Risk Parity,Crypto,0.08523263099910387
+2021-04-01,Combined NewsLens Risk Parity,Equity,0.9147673690008961
+2021-05-03,Combined Equal Weight,Crypto,0.16666666666666666
+2021-05-03,Combined Equal Weight,Equity,0.8333333333333334
+2021-05-03,Combined Maximum Sharpe,Crypto,0.4973345048682799
+2021-05-03,Combined Maximum Sharpe,Equity,0.5026654951317202
+2021-05-03,Combined Minimum Variance,Crypto,0.0050574815149191914
+2021-05-03,Combined Minimum Variance,Equity,0.9949425184850808
+2021-05-03,Combined NewsLens Breadth-Sentiment,Crypto,0.07985706252552392
+2021-05-03,Combined NewsLens Breadth-Sentiment,Equity,0.9201429374744763
+2021-05-03,Combined NewsLens Risk Parity,Crypto,0.08144971592630071
+2021-05-03,Combined NewsLens Risk Parity,Equity,0.9185502840736994
+2021-06-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-06-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-06-01,Combined Maximum Sharpe,Crypto,0.43066825808878073
+2021-06-01,Combined Maximum Sharpe,Equity,0.5693317419112193
+2021-06-01,Combined Minimum Variance,Crypto,0.001968036326999329
+2021-06-01,Combined Minimum Variance,Equity,0.9980319636730008
+2021-06-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06823005871443656
+2021-06-01,Combined NewsLens Breadth-Sentiment,Equity,0.9317699412855635
+2021-06-01,Combined NewsLens Risk Parity,Crypto,0.07166667595416226
+2021-06-01,Combined NewsLens Risk Parity,Equity,0.9283333240458378
+2021-07-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-07-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-07-01,Combined Maximum Sharpe,Crypto,0.35604112591141435
+2021-07-01,Combined Maximum Sharpe,Equity,0.6439588740885857
+2021-07-01,Combined Minimum Variance,Crypto,0.0025631583926362038
+2021-07-01,Combined Minimum Variance,Equity,0.9974368416073638
+2021-07-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07209627486933916
+2021-07-01,Combined NewsLens Breadth-Sentiment,Equity,0.927903725130661
+2021-07-01,Combined NewsLens Risk Parity,Crypto,0.07019313876203977
+2021-07-01,Combined NewsLens Risk Parity,Equity,0.9298068612379603
+2021-08-02,Combined Equal Weight,Crypto,0.16666666666666666
+2021-08-02,Combined Equal Weight,Equity,0.8333333333333334
+2021-08-02,Combined Maximum Sharpe,Crypto,0.3470256555662864
+2021-08-02,Combined Maximum Sharpe,Equity,0.6529743444337135
+2021-08-02,Combined Minimum Variance,Crypto,0.003251871300643652
+2021-08-02,Combined Minimum Variance,Equity,0.9967481286993565
+2021-08-02,Combined NewsLens Breadth-Sentiment,Crypto,0.06962892756242949
+2021-08-02,Combined NewsLens Breadth-Sentiment,Equity,0.9303710724375706
+2021-08-02,Combined NewsLens Risk Parity,Crypto,0.06992470650761703
+2021-08-02,Combined NewsLens Risk Parity,Equity,0.930075293492383
+2021-09-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-09-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-09-01,Combined Maximum Sharpe,Crypto,0.3431360012341235
+2021-09-01,Combined Maximum Sharpe,Equity,0.6568639987658764
+2021-09-01,Combined Minimum Variance,Crypto,0.004343036776445353
+2021-09-01,Combined Minimum Variance,Equity,0.9956569632235547
+2021-09-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07003436225301482
+2021-09-01,Combined NewsLens Breadth-Sentiment,Equity,0.9299656377469853
+2021-09-01,Combined NewsLens Risk Parity,Crypto,0.06931302047722372
+2021-09-01,Combined NewsLens Risk Parity,Equity,0.9306869795227763
+2021-10-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-10-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-10-01,Combined Maximum Sharpe,Crypto,0.3487954487804017
+2021-10-01,Combined Maximum Sharpe,Equity,0.6512045512195982
+2021-10-01,Combined Minimum Variance,Crypto,0.0023120050222388317
+2021-10-01,Combined Minimum Variance,Equity,0.9976879949777614
+2021-10-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07187743017178809
+2021-10-01,Combined NewsLens Breadth-Sentiment,Equity,0.928122569828212
+2021-10-01,Combined NewsLens Risk Parity,Crypto,0.06834629404405225
+2021-10-01,Combined NewsLens Risk Parity,Equity,0.9316537059559478
+2021-11-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-11-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-11-01,Combined Maximum Sharpe,Crypto,0.3487265143602174
+2021-11-01,Combined Maximum Sharpe,Equity,0.6512734856397828
+2021-11-01,Combined Minimum Variance,Crypto,0.0020929624337157485
+2021-11-01,Combined Minimum Variance,Equity,0.9979070375662842
+2021-11-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07089579795048273
+2021-11-01,Combined NewsLens Breadth-Sentiment,Equity,0.929104202049517
+2021-11-01,Combined NewsLens Risk Parity,Crypto,0.06836727798674863
+2021-11-01,Combined NewsLens Risk Parity,Equity,0.9316327220132515
+2021-12-01,Combined Equal Weight,Crypto,0.16666666666666666
+2021-12-01,Combined Equal Weight,Equity,0.8333333333333334
+2021-12-01,Combined Maximum Sharpe,Crypto,0.34430714492798253
+2021-12-01,Combined Maximum Sharpe,Equity,0.6556928550720176
+2021-12-01,Combined Minimum Variance,Crypto,0.000846950527286191
+2021-12-01,Combined Minimum Variance,Equity,0.999153049472714
+2021-12-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07312576389277377
+2021-12-01,Combined NewsLens Breadth-Sentiment,Equity,0.9268742361072263
+2021-12-01,Combined NewsLens Risk Parity,Crypto,0.06837084896864953
+2021-12-01,Combined NewsLens Risk Parity,Equity,0.9316291510313504
+2022-01-03,Combined Equal Weight,Crypto,0.16666666666666666
+2022-01-03,Combined Equal Weight,Equity,0.8333333333333334
+2022-01-03,Combined Maximum Sharpe,Crypto,0.2601253297806969
+2022-01-03,Combined Maximum Sharpe,Equity,0.7398746702193032
+2022-01-03,Combined Minimum Variance,Crypto,0.0010992170013968434
+2022-01-03,Combined Minimum Variance,Equity,0.9989007829986033
+2022-01-03,Combined NewsLens Breadth-Sentiment,Crypto,0.07075522311857219
+2022-01-03,Combined NewsLens Breadth-Sentiment,Equity,0.9292447768814278
+2022-01-03,Combined NewsLens Risk Parity,Crypto,0.06837116209755092
+2022-01-03,Combined NewsLens Risk Parity,Equity,0.9316288379024491
+2022-02-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-02-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-02-01,Combined Maximum Sharpe,Crypto,0.25966105631100544
+2022-02-01,Combined Maximum Sharpe,Equity,0.7403389436889947
+2022-02-01,Combined Minimum Variance,Crypto,0.00012235400278807912
+2022-02-01,Combined Minimum Variance,Equity,0.999877645997212
+2022-02-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06563742856764043
+2022-02-01,Combined NewsLens Breadth-Sentiment,Equity,0.9343625714323597
+2022-02-01,Combined NewsLens Risk Parity,Crypto,0.06867161962213136
+2022-02-01,Combined NewsLens Risk Parity,Equity,0.9313283803778686
+2022-03-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-03-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-03-01,Combined Maximum Sharpe,Crypto,0.25630461143593364
+2022-03-01,Combined Maximum Sharpe,Equity,0.7436953885640663
+2022-03-01,Combined Minimum Variance,Crypto,0.0012369650226967083
+2022-03-01,Combined Minimum Variance,Equity,0.9987630349773032
+2022-03-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06697241711474833
+2022-03-01,Combined NewsLens Breadth-Sentiment,Equity,0.9330275828852517
+2022-03-01,Combined NewsLens Risk Parity,Crypto,0.06871337532056518
+2022-03-01,Combined NewsLens Risk Parity,Equity,0.931286624679435
+2022-04-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-04-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-04-01,Combined Maximum Sharpe,Crypto,0.2520377803692561
+2022-04-01,Combined Maximum Sharpe,Equity,0.7479622196307438
+2022-04-01,Combined Minimum Variance,Crypto,0.0013926967800373313
+2022-04-01,Combined Minimum Variance,Equity,0.9986073032199627
+2022-04-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06829611842326017
+2022-04-01,Combined NewsLens Breadth-Sentiment,Equity,0.9317038815767398
+2022-04-01,Combined NewsLens Risk Parity,Crypto,0.06914625352763398
+2022-04-01,Combined NewsLens Risk Parity,Equity,0.930853746472366
+2022-05-02,Combined Equal Weight,Crypto,0.16666666666666666
+2022-05-02,Combined Equal Weight,Equity,0.8333333333333334
+2022-05-02,Combined Maximum Sharpe,Crypto,0.2630433058887603
+2022-05-02,Combined Maximum Sharpe,Equity,0.7369566941112398
+2022-05-02,Combined Minimum Variance,Crypto,0.0027893448831641816
+2022-05-02,Combined Minimum Variance,Equity,0.9972106551168359
+2022-05-02,Combined NewsLens Breadth-Sentiment,Crypto,0.061555790654165665
+2022-05-02,Combined NewsLens Breadth-Sentiment,Equity,0.9384442093458345
+2022-05-02,Combined NewsLens Risk Parity,Crypto,0.06951618732983243
+2022-05-02,Combined NewsLens Risk Parity,Equity,0.9304838126701677
+2022-06-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-06-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-06-01,Combined Maximum Sharpe,Crypto,0.23443030402711645
+2022-06-01,Combined Maximum Sharpe,Equity,0.7655696959728835
+2022-06-01,Combined Minimum Variance,Crypto,6.412756181833707e-05
+2022-06-01,Combined Minimum Variance,Equity,0.9999358724381817
+2022-06-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06316555747141865
+2022-06-01,Combined NewsLens Breadth-Sentiment,Equity,0.9368344425285815
+2022-06-01,Combined NewsLens Risk Parity,Crypto,0.06925344058627603
+2022-06-01,Combined NewsLens Risk Parity,Equity,0.9307465594137241
+2022-07-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-07-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-07-01,Combined Maximum Sharpe,Crypto,0.19701559479079403
+2022-07-01,Combined Maximum Sharpe,Equity,0.802984405209206
+2022-07-01,Combined Minimum Variance,Crypto,4.159277273159158e-05
+2022-07-01,Combined Minimum Variance,Equity,0.9999584072272685
+2022-07-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06856543850456591
+2022-07-01,Combined NewsLens Breadth-Sentiment,Equity,0.9314345614954341
+2022-07-01,Combined NewsLens Risk Parity,Crypto,0.06930856098934078
+2022-07-01,Combined NewsLens Risk Parity,Equity,0.9306914390106592
+2022-08-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-08-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-08-01,Combined Maximum Sharpe,Crypto,0.2129400850027086
+2022-08-01,Combined Maximum Sharpe,Equity,0.7870599149972914
+2022-08-01,Combined Minimum Variance,Crypto,2.046742374142663e-05
+2022-08-01,Combined Minimum Variance,Equity,0.9999795325762586
+2022-08-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06259342172563183
+2022-08-01,Combined NewsLens Breadth-Sentiment,Equity,0.9374065782743681
+2022-08-01,Combined NewsLens Risk Parity,Crypto,0.06919054130853168
+2022-08-01,Combined NewsLens Risk Parity,Equity,0.9308094586914684
+2022-09-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-09-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-09-01,Combined Maximum Sharpe,Crypto,0.20862278344663276
+2022-09-01,Combined Maximum Sharpe,Equity,0.7913772165533672
+2022-09-01,Combined Minimum Variance,Crypto,0.00037398881792846103
+2022-09-01,Combined Minimum Variance,Equity,0.9996260111820716
+2022-09-01,Combined NewsLens Breadth-Sentiment,Crypto,0.0712351627263724
+2022-09-01,Combined NewsLens Breadth-Sentiment,Equity,0.9287648372736277
+2022-09-01,Combined NewsLens Risk Parity,Crypto,0.06921644298031462
+2022-09-01,Combined NewsLens Risk Parity,Equity,0.9307835570196854
+2022-10-03,Combined Equal Weight,Crypto,0.16666666666666666
+2022-10-03,Combined Equal Weight,Equity,0.8333333333333334
+2022-10-03,Combined Maximum Sharpe,Crypto,0.26129378803094855
+2022-10-03,Combined Maximum Sharpe,Equity,0.7387062119690515
+2022-10-03,Combined Minimum Variance,Crypto,8.155688408161339e-07
+2022-10-03,Combined Minimum Variance,Equity,0.9999991844311593
+2022-10-03,Combined NewsLens Breadth-Sentiment,Crypto,0.07024169686848693
+2022-10-03,Combined NewsLens Breadth-Sentiment,Equity,0.929758303131513
+2022-10-03,Combined NewsLens Risk Parity,Crypto,0.06954984118660179
+2022-10-03,Combined NewsLens Risk Parity,Equity,0.9304501588133983
+2022-11-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-11-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-11-01,Combined Maximum Sharpe,Crypto,0.20515108897638223
+2022-11-01,Combined Maximum Sharpe,Equity,0.7948489110236177
+2022-11-01,Combined Minimum Variance,Crypto,0.0009257442285507686
+2022-11-01,Combined Minimum Variance,Equity,0.9990742557714493
+2022-11-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06862014355627533
+2022-11-01,Combined NewsLens Breadth-Sentiment,Equity,0.9313798564437246
+2022-11-01,Combined NewsLens Risk Parity,Crypto,0.0704393270371406
+2022-11-01,Combined NewsLens Risk Parity,Equity,0.9295606729628595
+2022-12-01,Combined Equal Weight,Crypto,0.16666666666666666
+2022-12-01,Combined Equal Weight,Equity,0.8333333333333334
+2022-12-01,Combined Maximum Sharpe,Crypto,0.16355949505702216
+2022-12-01,Combined Maximum Sharpe,Equity,0.836440504942978
+2022-12-01,Combined Minimum Variance,Crypto,0.00040566277439086425
+2022-12-01,Combined Minimum Variance,Equity,0.9995943372256091
+2022-12-01,Combined NewsLens Breadth-Sentiment,Crypto,0.0698858178536916
+2022-12-01,Combined NewsLens Breadth-Sentiment,Equity,0.9301141821463085
+2022-12-01,Combined NewsLens Risk Parity,Crypto,0.07028953659137364
+2022-12-01,Combined NewsLens Risk Parity,Equity,0.9297104634086264
+2023-01-03,Combined Equal Weight,Crypto,0.16666666666666666
+2023-01-03,Combined Equal Weight,Equity,0.8333333333333334
+2023-01-03,Combined Maximum Sharpe,Crypto,0.17418098696098744
+2023-01-03,Combined Maximum Sharpe,Equity,0.8258190130390126
+2023-01-03,Combined Minimum Variance,Crypto,0.0004517027655181799
+2023-01-03,Combined Minimum Variance,Equity,0.9995482972344819
+2023-01-03,Combined NewsLens Breadth-Sentiment,Crypto,0.06399455696203499
+2023-01-03,Combined NewsLens Breadth-Sentiment,Equity,0.936005443037965
+2023-01-03,Combined NewsLens Risk Parity,Crypto,0.07051584800877463
+2023-01-03,Combined NewsLens Risk Parity,Equity,0.9294841519912255
+2023-02-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-02-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-02-01,Combined Maximum Sharpe,Crypto,0.1706816407347502
+2023-02-01,Combined Maximum Sharpe,Equity,0.8293183592652498
+2023-02-01,Combined Minimum Variance,Crypto,0.00017788385657008067
+2023-02-01,Combined Minimum Variance,Equity,0.9998221161434299
+2023-02-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06455217070952059
+2023-02-01,Combined NewsLens Breadth-Sentiment,Equity,0.9354478292904794
+2023-02-01,Combined NewsLens Risk Parity,Crypto,0.07076744190307888
+2023-02-01,Combined NewsLens Risk Parity,Equity,0.9292325580969211
+2023-03-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-03-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-03-01,Combined Maximum Sharpe,Crypto,0.1817415044182855
+2023-03-01,Combined Maximum Sharpe,Equity,0.8182584955817147
+2023-03-01,Combined Minimum Variance,Crypto,0.0004664287395870066
+2023-03-01,Combined Minimum Variance,Equity,0.999533571260413
+2023-03-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07099946379092352
+2023-03-01,Combined NewsLens Breadth-Sentiment,Equity,0.9290005362090765
+2023-03-01,Combined NewsLens Risk Parity,Crypto,0.07091568185414167
+2023-03-01,Combined NewsLens Risk Parity,Equity,0.9290843181458583
+2023-04-03,Combined Equal Weight,Crypto,0.16666666666666666
+2023-04-03,Combined Equal Weight,Equity,0.8333333333333334
+2023-04-03,Combined Maximum Sharpe,Crypto,0.17381634761627118
+2023-04-03,Combined Maximum Sharpe,Equity,0.8261836523837289
+2023-04-03,Combined Minimum Variance,Crypto,0.0022390580244617776
+2023-04-03,Combined Minimum Variance,Equity,0.9977609419755383
+2023-04-03,Combined NewsLens Breadth-Sentiment,Crypto,0.0695315788831631
+2023-04-03,Combined NewsLens Breadth-Sentiment,Equity,0.930468421116837
+2023-04-03,Combined NewsLens Risk Parity,Crypto,0.07096624768024236
+2023-04-03,Combined NewsLens Risk Parity,Equity,0.9290337523197576
+2023-05-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-05-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-05-01,Combined Maximum Sharpe,Crypto,0.17670340035636853
+2023-05-01,Combined Maximum Sharpe,Equity,0.8232965996436316
+2023-05-01,Combined Minimum Variance,Crypto,0.00169662921830004
+2023-05-01,Combined Minimum Variance,Equity,0.9983033707817
+2023-05-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06693258303636686
+2023-05-01,Combined NewsLens Breadth-Sentiment,Equity,0.9330674169636333
+2023-05-01,Combined NewsLens Risk Parity,Crypto,0.07120448547073155
+2023-05-01,Combined NewsLens Risk Parity,Equity,0.9287955145292682
+2023-06-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-06-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-06-01,Combined Maximum Sharpe,Crypto,0.18762839634466155
+2023-06-01,Combined Maximum Sharpe,Equity,0.8123716036553384
+2023-06-01,Combined Minimum Variance,Crypto,0.00030251830876154324
+2023-06-01,Combined Minimum Variance,Equity,0.9996974816912384
+2023-06-01,Combined NewsLens Breadth-Sentiment,Crypto,0.0725321717324509
+2023-06-01,Combined NewsLens Breadth-Sentiment,Equity,0.9274678282675491
+2023-06-01,Combined NewsLens Risk Parity,Crypto,0.07155385582540641
+2023-06-01,Combined NewsLens Risk Parity,Equity,0.9284461441745936
+2023-07-03,Combined Equal Weight,Crypto,0.16666666666666666
+2023-07-03,Combined Equal Weight,Equity,0.8333333333333334
+2023-07-03,Combined Maximum Sharpe,Crypto,0.1781465066205645
+2023-07-03,Combined Maximum Sharpe,Equity,0.8218534933794355
+2023-07-03,Combined Minimum Variance,Crypto,0.0012362529792231695
+2023-07-03,Combined Minimum Variance,Equity,0.9987637470207767
+2023-07-03,Combined NewsLens Breadth-Sentiment,Crypto,0.06622349739152247
+2023-07-03,Combined NewsLens Breadth-Sentiment,Equity,0.9337765026084774
+2023-07-03,Combined NewsLens Risk Parity,Crypto,0.07126745272853091
+2023-07-03,Combined NewsLens Risk Parity,Equity,0.9287325472714691
+2023-08-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-08-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-08-01,Combined Maximum Sharpe,Crypto,0.17563656324371757
+2023-08-01,Combined Maximum Sharpe,Equity,0.8243634367562824
+2023-08-01,Combined Minimum Variance,Crypto,0.0016212010386812976
+2023-08-01,Combined Minimum Variance,Equity,0.9983787989613189
+2023-08-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06600101074185515
+2023-08-01,Combined NewsLens Breadth-Sentiment,Equity,0.9339989892581447
+2023-08-01,Combined NewsLens Risk Parity,Crypto,0.07069600944072398
+2023-08-01,Combined NewsLens Risk Parity,Equity,0.9293039905592761
+2023-09-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-09-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-09-01,Combined Maximum Sharpe,Crypto,0.15281651541355182
+2023-09-01,Combined Maximum Sharpe,Equity,0.8471834845864482
+2023-09-01,Combined Minimum Variance,Crypto,0.0004244548383206382
+2023-09-01,Combined Minimum Variance,Equity,0.9995755451616795
+2023-09-01,Combined NewsLens Breadth-Sentiment,Crypto,0.06862460213695654
+2023-09-01,Combined NewsLens Breadth-Sentiment,Equity,0.9313753978630436
+2023-09-01,Combined NewsLens Risk Parity,Crypto,0.07072489688856
+2023-09-01,Combined NewsLens Risk Parity,Equity,0.9292751031114401
+2023-10-02,Combined Equal Weight,Crypto,0.16666666666666666
+2023-10-02,Combined Equal Weight,Equity,0.8333333333333334
+2023-10-02,Combined Maximum Sharpe,Crypto,0.17155062180143618
+2023-10-02,Combined Maximum Sharpe,Equity,0.8284493781985638
+2023-10-02,Combined Minimum Variance,Crypto,0.00043992447035373443
+2023-10-02,Combined Minimum Variance,Equity,0.9995600755296462
+2023-10-02,Combined NewsLens Breadth-Sentiment,Crypto,0.06626537822229055
+2023-10-02,Combined NewsLens Breadth-Sentiment,Equity,0.9337346217777096
+2023-10-02,Combined NewsLens Risk Parity,Crypto,0.07094414425128374
+2023-10-02,Combined NewsLens Risk Parity,Equity,0.9290558557487161
+2023-11-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-11-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-11-01,Combined Maximum Sharpe,Crypto,0.20253181949470736
+2023-11-01,Combined Maximum Sharpe,Equity,0.7974681805052926
+2023-11-01,Combined Minimum Variance,Crypto,0.0013566957143852044
+2023-11-01,Combined Minimum Variance,Equity,0.9986433042856148
+2023-11-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07113307526762312
+2023-11-01,Combined NewsLens Breadth-Sentiment,Equity,0.928866924732377
+2023-11-01,Combined NewsLens Risk Parity,Crypto,0.07135203289350955
+2023-11-01,Combined NewsLens Risk Parity,Equity,0.9286479671064904
+2023-12-01,Combined Equal Weight,Crypto,0.16666666666666666
+2023-12-01,Combined Equal Weight,Equity,0.8333333333333334
+2023-12-01,Combined Maximum Sharpe,Crypto,0.19947386314643542
+2023-12-01,Combined Maximum Sharpe,Equity,0.8005261368535647
+2023-12-01,Combined Minimum Variance,Crypto,3.9222359751331994e-05
+2023-12-01,Combined Minimum Variance,Equity,0.9999607776402488
+2023-12-01,Combined NewsLens Breadth-Sentiment,Crypto,0.07904012808986119
+2023-12-01,Combined NewsLens Breadth-Sentiment,Equity,0.9209598719101387
+2023-12-01,Combined NewsLens Risk Parity,Crypto,0.07153031400888127
+2023-12-01,Combined NewsLens Risk Parity,Equity,0.928469685991119

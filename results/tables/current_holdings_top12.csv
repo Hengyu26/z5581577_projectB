@@ -1,0 +1,61 @@
+rebalance_date,fund,asset,asset_class,weight,sector,rank
+2023-12-01,Combined Equal Weight,ABBV,Equity,0.016666666666666666,Healthcare,1
+2023-12-01,Combined Equal Weight,ABT,Equity,0.016666666666666666,Healthcare,2
+2023-12-01,Combined Equal Weight,ADBE,Equity,0.016666666666666666,Tech,3
+2023-12-01,Combined Equal Weight,AEP,Equity,0.016666666666666666,Utilities,4
+2023-12-01,Combined Equal Weight,AMD,Equity,0.016666666666666666,Tech,5
+2023-12-01,Combined Equal Weight,AMGN,Equity,0.016666666666666666,Healthcare,6
+2023-12-01,Combined Equal Weight,AMT,Equity,0.016666666666666666,RealEstate,7
+2023-12-01,Combined Equal Weight,BA,Equity,0.016666666666666666,Industrials,8
+2023-12-01,Combined Equal Weight,CAT,Equity,0.016666666666666666,Industrials,9
+2023-12-01,Combined Equal Weight,CCI,Equity,0.016666666666666666,RealEstate,10
+2023-12-01,Combined Equal Weight,CMCSA,Equity,0.016666666666666666,Comm,11
+2023-12-01,Combined Equal Weight,COP,Equity,0.016666666666666666,Energy,12
+2023-12-01,Combined Maximum Sharpe,ABBV,Equity,0.11999999999999997,Healthcare,1
+2023-12-01,Combined Maximum Sharpe,NVDA,Equity,0.11999999999999997,Tech,2
+2023-12-01,Combined Maximum Sharpe,NUE,Equity,0.11999999999999997,Materials,3
+2023-12-01,Combined Maximum Sharpe,GILD,Equity,0.11791370526270258,Healthcare,4
+2023-12-01,Combined Maximum Sharpe,TMUS,Equity,0.11129838553713846,Comm,5
+2023-12-01,Combined Maximum Sharpe,WMT,Equity,0.088034910606011,Consumer,6
+2023-12-01,Combined Maximum Sharpe,BTC-USD,Crypto,0.0805518163580233,Crypto,7
+2023-12-01,Combined Maximum Sharpe,TRX-USD,Crypto,0.0585678600782542,Crypto,8
+2023-12-01,Combined Maximum Sharpe,PSA,Equity,0.03922912189333755,RealEstate,9
+2023-12-01,Combined Maximum Sharpe,XOM,Equity,0.02703143785920651,Energy,10
+2023-12-01,Combined Maximum Sharpe,COP,Equity,0.023525356264302286,Energy,11
+2023-12-01,Combined Maximum Sharpe,ETH-USD,Crypto,0.021463164606962553,Crypto,12
+2023-12-01,Combined Minimum Variance,WMT,Equity,0.05327523493926469,Consumer,1
+2023-12-01,Combined Minimum Variance,GILD,Equity,0.051094376517732805,Healthcare,2
+2023-12-01,Combined Minimum Variance,MRK,Equity,0.04932320713138157,Healthcare,3
+2023-12-01,Combined Minimum Variance,NEM,Equity,0.048264400195655484,Materials,4
+2023-12-01,Combined Minimum Variance,EA,Equity,0.046453776527083976,Comm,5
+2023-12-01,Combined Minimum Variance,ABBV,Equity,0.04620012783697528,Healthcare,6
+2023-12-01,Combined Minimum Variance,AMGN,Equity,0.041040827893526755,Healthcare,7
+2023-12-01,Combined Minimum Variance,KO,Equity,0.03834545883971366,Consumer,8
+2023-12-01,Combined Minimum Variance,TTWO,Equity,0.03778471110985443,Comm,9
+2023-12-01,Combined Minimum Variance,AEP,Equity,0.037460750070497977,Utilities,10
+2023-12-01,Combined Minimum Variance,PSA,Equity,0.03654477366084481,RealEstate,11
+2023-12-01,Combined Minimum Variance,T,Equity,0.03424949049283484,Comm,12
+2023-12-01,Combined NewsLens Breadth-Sentiment,MRK,Equity,0.02549154178003582,Healthcare,1
+2023-12-01,Combined NewsLens Breadth-Sentiment,KO,Equity,0.02474512862550722,Consumer,2
+2023-12-01,Combined NewsLens Breadth-Sentiment,ABBV,Equity,0.02448186016700242,Healthcare,3
+2023-12-01,Combined NewsLens Breadth-Sentiment,PSA,Equity,0.023726993020892536,RealEstate,4
+2023-12-01,Combined NewsLens Breadth-Sentiment,WMT,Equity,0.023458194786250258,Consumer,5
+2023-12-01,Combined NewsLens Breadth-Sentiment,AMGN,Equity,0.02333877127108041,Healthcare,6
+2023-12-01,Combined NewsLens Breadth-Sentiment,AEP,Equity,0.023323405353984535,Utilities,7
+2023-12-01,Combined NewsLens Breadth-Sentiment,V,Equity,0.023319201239778663,Financials,8
+2023-12-01,Combined NewsLens Breadth-Sentiment,GILD,Equity,0.02311284712613369,Healthcare,9
+2023-12-01,Combined NewsLens Breadth-Sentiment,DUK,Equity,0.023106754767626546,Utilities,10
+2023-12-01,Combined NewsLens Breadth-Sentiment,ABT,Equity,0.02200740070714909,Healthcare,11
+2023-12-01,Combined NewsLens Breadth-Sentiment,SO,Equity,0.02137830019409951,Utilities,12
+2023-12-01,Combined NewsLens Risk Parity,KO,Equity,0.027648940676844768,Consumer,1
+2023-12-01,Combined NewsLens Risk Parity,WMT,Equity,0.02621098664899778,Consumer,2
+2023-12-01,Combined NewsLens Risk Parity,MRK,Equity,0.025715019432592443,Healthcare,3
+2023-12-01,Combined NewsLens Risk Parity,ABBV,Equity,0.024696486206005914,Healthcare,4
+2023-12-01,Combined NewsLens Risk Parity,AEP,Equity,0.0237318085675322,Utilities,5
+2023-12-01,Combined NewsLens Risk Parity,AMGN,Equity,0.023543376149915227,Healthcare,6
+2023-12-01,Combined NewsLens Risk Parity,DUK,Equity,0.023511364332933625,Utilities,7
+2023-12-01,Combined NewsLens Risk Parity,GILD,Equity,0.023315471387318768,Healthcare,8
+2023-12-01,Combined NewsLens Risk Parity,PSA,Equity,0.02250698483632526,RealEstate,9
+2023-12-01,Combined NewsLens Risk Parity,EA,Equity,0.022354924628088805,Comm,10
+2023-12-01,Combined NewsLens Risk Parity,ABT,Equity,0.022200333809875666,Healthcare,11
+2023-12-01,Combined NewsLens Risk Parity,T,Equity,0.02217289555147567,Comm,12
